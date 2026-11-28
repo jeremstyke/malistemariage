@@ -3078,6 +3078,7 @@ g("cadeau-noel-jeunes-maries/",
 <li><strong>La personnalisation commandée trop tard.</strong> Gravure et impression demandent du temps : commandez début décembre au plus tard.</li>
 </ul>
 <p>Si le couple prépare encore sa liste, ou s'il en ouvre une pour son installation, notre <a href="{R}checklist/">checklist de la liste de mariage</a> l'aidera à ne rien oublier.</p>
+<p>Toute la famille réunie pour Noël ? Tirer au sort qui offre à qui évite que les jeunes mariés reçoivent trois fois le même cadeau. <a href="https://qui-offre-a-qui.fr/pere-noel-secret-famille/">Le Père Noël secret en famille</a> s'organise gratuitement en 2 minutes.</p>
 """,
   faq=[("Quel cadeau de Noël offrir à des jeunes mariés ?", "Un cadeau qui rappelle le mariage ou lance leurs traditions à deux : une boule de Noël gravée de la date du mariage, un album pour les photos du jour J, une boîte à souvenirs ou un service à fondue pour leurs premiers dîners. Si leur liste de mariage est encore ouverte, un article restant est un choix sûr."),
        ("Combien dépenser pour le cadeau de Noël d'un couple de jeunes mariés ?", "Il n'y a pas de règle. Une petite attention à moins de 30 € fait plaisir, un cadeau commun tourne souvent entre 30 et 80 €, et un cadeau plus important se partage à plusieurs. L'important est de rester dans un budget confortable pour vous."),
