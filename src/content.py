@@ -77,11 +77,12 @@ def g(slug, title, h1, desc, body, faq=None, short=None):
     GUIDES.append(dict(slug=slug, title=title, h1=h1, desc=desc, body=body, faq=faq or [], short=short or h1))
 
 g("liste-de-mariage-amazon/",
-  "Liste de mariage Amazon : comment ça marche ? (2026)",
+  "Liste de mariage Amazon 2026 : comment ça marche, avis et limites",
   "Liste de mariage Amazon : comment ça marche ?",
-  "Création, partage, livraison, cagnotte et limites : le guide complet de la liste de mariage Amazon, étape par étape, pour la créer en 10 minutes.",
+  "Liste de mariage Amazon : création gratuite en 5 étapes, partage, livraison, ce qu'elle ne fait pas (cagnotte, remise) et notre avis pour une liste de Noël.",
   """
-<p>La liste de mariage Amazon est gratuite et se crée en quelques minutes avec un compte Amazon. Vous ajoutez les articles qui vous font envie, vous partagez le lien, et vos invités achètent directement. Chaque article offert est marqué comme acheté : fini les trois grille-pain.</p>
+<p><strong>En bref</strong> : la liste de mariage Amazon est gratuite, se crée en 5 étapes avec un simple compte Amazon (Prime n'est pas nécessaire) et se partage par un lien. Vos invités achètent depuis la liste, l'article est marqué comme offert et livré à l'adresse choisie. Elle ne propose ni cagnotte libre pour le voyage de noces, ni remise de fin de liste confirmée en France : comptez sur le catalogue, pas sur une réduction.</p>
+<p>La liste de mariage Amazon se crée en quelques minutes. Vous ajoutez les articles qui vous font envie, vous partagez le lien, et vos invités achètent directement. Chaque article offert est marqué comme acheté : fini les trois grille-pain. Chez Ma liste mariage, c'est notre choix pour équiper la maison, à compléter par une cagnotte si vous avez un projet.</p>
 {CTA}
 <h2>Pourquoi choisir une liste Amazon ?</h2>
 <p>Le premier avantage, c'est le <strong>catalogue</strong> : cuisine, linge, électroménager, bagages, high-tech, livres. Vous trouvez tout au même endroit, à tous les prix, du petit cadeau à 15 € au robot pâtissier à 500 €. Les invités n'ont pas besoin d'aller dans un magasin précis : ils commandent depuis leur canapé.</p>
@@ -105,6 +106,16 @@ g("liste-de-mariage-amazon/",
 </ul>
 <h2>La livraison des cadeaux</h2>
 <p>Les invités choisissent de faire livrer chez vous ou chez eux. Si vous ne voulez pas recevoir trente colis la semaine du mariage, précisez dans votre message que la livraison peut se faire à votre adresse après la date. Vérifiez dans les réglages de la liste quelles informations d'adresse sont visibles par les invités avant de la partager.</p>
+<h2>Les cadeaux qui marchent le mieux sur une liste Amazon</h2>
+<p>Le catalogue est la vraie force de la liste. Les invités choisissent plus volontiers des articles précis, d'une marque connue, avec une fiche claire. Trois familles reviennent sur presque toutes les listes : le petit électroménager de cuisine, le linge de maison et les arts de la table. Pour choisir le bon modèle, nos comparatifs vont plus loin, comme le <a href="{R}meilleur-robot-patissier/">top des robots pâtissiers</a> ou celui des <a href="{R}couette-liste-de-mariage/">couettes pour une liste de mariage</a>.</p>
+<table><thead><tr><th>Budget de l'invité</th><th>Exemples à ajouter</th></tr></thead><tbody>
+<tr><td>Moins de 40 €</td><td>Planche à découper, torchons en lin, verres, moules à gâteau</td></tr>
+<tr><td>40 à 120 €</td><td>Poêles, parure de lit, couteaux de cuisine, cocotte en fonte de petite taille</td></tr>
+<tr><td>À plusieurs</td><td>Robot pâtissier, machine à café à grain, aspirateur balai, valises</td></tr>
+</tbody></table>
+<p><a href="{AMZ:cadeau liste de mariage cuisine}" rel="sponsored nofollow noopener" target="_blank">Voir les idées cuisine sur Amazon</a></p>
+<h2>Une liste de mariage Amazon pour Noël ?</h2>
+<p>Si vous vous mariez en 2027, ouvrir la liste avant les fêtes a deux avantages. Vos proches peuvent déjà s'en servir pour un cadeau de Noël utile au couple, et vous voyez, en famille, ce qui plaît ou manque. Pensez juste à la remplir d'articles à tous les prix et à la mettre à jour en janvier. Pour un couple déjà marié, nos idées de <a href="{R}cadeau-noel-jeunes-maries/">cadeau de Noël pour des jeunes mariés</a> partent souvent de la liste restée ouverte.</p>
 <h2>Les limites de la liste Amazon</h2>
 <p>Amazon ne convient pas à tout le monde. Il n'y a pas de cagnotte libre pour financer un voyage de noces comme sur certaines plateformes dédiées, les articles de petits créateurs sont rares, et certains invités préfèrent offrir de l'argent. Beaucoup de couples combinent donc une liste Amazon pour la maison et une <a href="{R}liste-de-mariage-ou-cagnotte/">cagnotte</a> pour le voyage.</p>
 <h2>Nos conseils pour une liste réussie</h2>
@@ -115,12 +126,15 @@ g("liste-de-mariage-amazon/",
 <li><strong>Revenez sur la liste chaque mois</strong> pour ajouter des articles si elle se vide vite.</li>
 <li><strong>Notez qui a offert quoi</strong> au fur et à mesure pour vos <a href="{R}remerciements-mariage/">remerciements</a>.</li>
 </ul>
+<p>Besoin de changer la date, de masquer la liste ou de la fermer après le mariage ? Notre guide pour <a href="{R}modifier-supprimer-liste-de-mariage-amazon/">modifier ou supprimer sa liste de mariage Amazon</a> détaille chaque réglage.</p>
 """,
   faq=[
     ("La liste de mariage Amazon est-elle gratuite ?", "Oui. La création, la gestion et le partage sont gratuits. L'abonnement Prime n'est pas nécessaire pour créer une liste."),
     ("Comment trouver la liste de mariage Amazon de quelqu'un ?", "Le plus simple est de demander le lien aux mariés. Si la liste est publique, vous pouvez aussi la chercher par le nom des mariés sur la page liste de mariage d'Amazon."),
     ("Peut-on gérer la liste à deux ?", "Oui, vous pouvez ajouter un cotitulaire pour que les deux mariés puissent modifier la liste."),
     ("Les invités voient-ils qui a offert quoi ?", "Non, les autres invités voient seulement que l'article est acheté. Les mariés, eux, peuvent retrouver les messages des invités."),
+    ("Y a-t-il une réduction sur la liste de mariage Amazon ?", "Nous n'en connaissons aucune confirmée en France. Vos invités paient le prix affiché sur la fiche au moment de leur commande, promotions du moment comprises."),
+    ("Peut-on ouvrir sa liste de mariage Amazon avant Noël ?", "Oui. Une liste ouverte avant les fêtes permet à vos proches d'offrir un cadeau utile au couple dès Noël. Mettez-la à jour ensuite pour les invités du mariage."),
   ],
   short="Liste de mariage Amazon : le guide")
 

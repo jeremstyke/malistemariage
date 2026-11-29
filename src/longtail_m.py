@@ -112,17 +112,28 @@ g("modifier-supprimer-liste-de-mariage-amazon/",
   short="Modifier sa liste Amazon")
 
 g("liste-de-mariage-a-imprimer/",
+  "Liste de mariage à imprimer : checklist PDF gratuite à cocher",
   "Liste de mariage à imprimer : la checklist gratuite",
-  "Liste de mariage à imprimer",
-  "Imprimez notre checklist de liste de mariage, pièce par pièce, pour préparer votre liste à deux sur papier ou la donner aux invités qui préfèrent le papier.",
+  "Liste de mariage à imprimer gratuitement : la checklist pièce par pièce à cocher à deux, une version papier pour les invités âgés et le lien vers votre liste.",
   """
-<p>Certains couples aiment préparer leur liste sur papier, un crayon à la main. Et certains invités, souvent les plus âgés, préfèrent une liste imprimée. Voici notre checklist complète, prête à imprimer.</p>
+<p><strong>En bref</strong> : cette liste de mariage à imprimer est gratuite et se lance depuis votre navigateur (Imprimer, puis Enregistrer en PDF si vous voulez un fichier). Elle reprend notre checklist pièce par pièce, de la cuisine au voyage, à cocher à deux. Pour éviter les doublons, les cadeaux doivent ensuite être achetés depuis une liste en ligne.</p>
+<p>Certains couples aiment préparer leur liste sur papier, un crayon à la main. Et certains invités, souvent les plus âgés, préfèrent une liste imprimée. Chez Ma liste mariage, nous avons fait cette version papier pour ces deux usages.</p>
 {CTA}
 <h2>La checklist à imprimer</h2>
 <p>Cochez au crayon ce qui vous fait envie, puis ajoutez les articles à votre liste en ligne. Vous préférez cocher sur écran ? Utilisez notre <a href="{R}checklist/">checklist interactive</a>, qui garde vos choix.</p>
 {PRINTLIST}
 <h2>Comment l'utiliser à deux</h2>
 <p>Imprimez deux exemplaires, cochez chacun de votre côté, puis comparez. Ce que vous avez coché tous les deux va directement dans la liste. Le reste se discute autour d'un café.</p>
+<ol>
+<li><strong>Imprimez</strong> la page en noir et blanc, sur du papier A4 : la mise en page masque les menus et les boutons.</li>
+<li><strong>Cochez</strong> les articles en notant à côté la taille, la couleur ou le modèle voulus (lit de 160 cm, diamètre de poêle).</li>
+<li><strong>Classez</strong> en trois budgets : moins de 40 €, 40 à 120 €, cadeaux à plusieurs.</li>
+<li><strong>Reportez</strong> chaque article dans votre liste en ligne, avec la bonne quantité.</li>
+</ol>
+<p>Vous organisez tout le mariage sur papier ? Notre <a href="{R}retroplanning-mariage-a-imprimer/">rétroplanning de mariage à imprimer</a> se range dans le même classeur.</p>
+<h2>Les articles qu'on oublie sur une liste papier</h2>
+<p>Sur papier, on pense aux grands classiques et on oublie les détails qui font les bonnes listes : les quantités (douze verres plutôt qu'un lot), les tailles (housse de couette 220 x 240 cm pour un lit de 160) et les accessoires qui complètent un gros cadeau. Ajoutez-les dans la marge, ce sont souvent les cadeaux des invités au petit budget.</p>
+<p><a href="{AMZ:linge de maison liste de mariage}" rel="sponsored nofollow noopener" target="_blank">Voir le linge de maison sur Amazon</a></p>
 <h2>Une version papier pour les invités ?</h2>
 <p>Pour les grands-parents qui ne commandent pas en ligne, imprimez la liste de vos articles avec leur prix. Un proche peut ensuite passer la commande pour eux depuis la liste en ligne, pour que l'article soit bien marqué comme offert. Voyez notre guide pour <a href="{R}acheter-sur-une-liste-de-mariage-amazon/">offrir un cadeau sur une liste Amazon</a>.</p>
 <table><thead><tr><th>Format</th><th>Pour qui</th><th>Avantage</th></tr></thead><tbody>
@@ -130,9 +141,14 @@ g("liste-de-mariage-a-imprimer/",
 <tr><td>Checklist en ligne</td><td>Préparation à deux</td><td>Sauvegarde, liens vers les articles</td></tr>
 <tr><td>Liste Amazon</td><td>Tous les invités</td><td>Achat direct, pas de doublons</td></tr>
 </tbody></table>
+<p>Pour que l'invité retrouve votre liste en ligne depuis le papier, imprimez son lien en clair ou sous forme de QR code en bas de la page : un QR code se crée gratuitement sur <a href="https://hoplien.fr/guides/creer-un-qr-code-gratuit/?src=malistedemariage">Hoplien</a>.</p>
+<h2>Une liste papier pour les cadeaux de Noël</h2>
+<p>Si vous vous mariez l'an prochain, les fêtes de fin d'année sont un bon moment pour sortir la liste imprimée en famille : les grands-parents la regardent tranquillement, et vous notez leurs idées. Le jour où ils veulent offrir, un proche commande pour eux depuis la liste en ligne.</p>
 """,
   faq=[
     ("La liste imprimée suffit-elle pour les invités ?", "Elle aide à choisir, mais pour éviter les doublons, l'achat doit passer par votre liste en ligne. Un proche peut commander pour les invités qui ne sont pas à l'aise avec Internet."),
+    ("Comment imprimer la liste de mariage en PDF ?", "Ouvrez la page, choisissez Imprimer dans votre navigateur, puis Enregistrer en PDF comme imprimante. Vous obtenez un fichier gratuit à garder ou à envoyer."),
+    ("Que mettre sur une liste de mariage papier pour les invités ?", "Les articles avec leur modèle exact et leur prix indicatif, classés par budget, et le lien de votre liste en ligne en bas de page. Un QR code facilite l'accès depuis le papier."),
   ],
   short="Liste à imprimer")
 
@@ -144,7 +160,7 @@ g("liste-de-mariage-mariage-civil/",
 <p>Vous vous mariez à la mairie, avec un repas entre proches ? Une liste de mariage reste utile : vos invités voudront vous offrir quelque chose et préfèrent savoir quoi.</p>
 {CTA}
 <h2>Faut-il une liste pour un petit mariage ?</h2>
-<p>Ce n'est pas obligatoire, mais c'est pratique. Même avec 15 invités, vous éviterez les doublons et les cadeaux inutiles. Une liste courte suffit.</p>
+<p>Ce n'est pas obligatoire, mais c'est pratique. Même avec 15 invités, vous éviterez les doublons et les cadeaux inutiles. Une liste courte suffit. Vous vous pacsez plutôt ? Nos conseils pour une <a href="{R}liste-de-pacs/">liste de Pacs</a> suivent la même logique.</p>
 <h2>Combien d'articles ?</h2>
 <table><thead><tr><th>Nombre d'invités</th><th>Articles conseillés</th></tr></thead><tbody>
 <tr><td>Moins de 20</td><td>15 à 20</td></tr>
