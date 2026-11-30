@@ -20,7 +20,7 @@
 - [x] meilleure-centrale-vapeur/ | meilleure centrale vapeur | centrales vapeur et défroisseurs : Calor, Philips, Rowenta, Braun, Laurastar
 - [x] meilleure-plancha/ | meilleure plancha | planchas électriques et gaz : Forge Adour, Krampouz, Tefal, Eno, Campingaz
 - [x] couette-liste-de-mariage/ | couette liste de mariage / quelle couette offrir à des jeunes mariés | couettes tempérées, 4 saisons, duvet et synthétique, grand format 240x220 pour lit double : Dodo, Abeil, Drouault, Bleu Câlin
-- [ ] airfryer-liste-de-mariage/ | air fryer liste de mariage / airfryer cadeau de mariage | friteuses sans huile grand format pour 2 à 4 personnes : Ninja, Philips, Moulinex, Cosori, Tefal
+- [x] airfryer-liste-de-mariage/ | air fryer liste de mariage / airfryer cadeau de mariage | friteuses sans huile grand format pour 2 à 4 personnes : Ninja, Philips, Moulinex, Cosori, Tefal
 - [ ] robot-multifonction-liste-de-mariage/ | robot multifonction liste de mariage / robot de cuisine cadeau de mariage | robots de cuisine : Magimix, KitchenAid, Moulinex, Kenwood, Bosch
 - [ ] multicuiseur-liste-de-mariage/ | multicuiseur liste de mariage / Cookeo cadeau de mariage | robots cuiseurs et autocuiseurs : Moulinex Cookeo, Instant Pot, Ninja Foodi, Thermomix
 - [ ] appareil-a-raclette-liste-de-mariage/ | appareil à raclette liste de mariage / cadeau de mariage pour recevoir | raclettes 6 à 8 personnes et appareils 3 en 1 : Tefal, Lagrange, Boska, Severin

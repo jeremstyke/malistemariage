@@ -3094,3 +3094,124 @@ g("cadeau-noel-jeunes-maries/",
        ("Peut-on offrir un cadeau de leur liste de mariage à Noël ?", "Oui, c'est même une très bonne idée si la liste est encore en ligne. Vous êtes sûr d'offrir quelque chose qu'ils ont choisi. Demandez-leur le lien et vérifiez que l'article n'a pas déjà été acheté."),
        ("Faut-il offrir un cadeau à chacun ou un cadeau pour le couple ?", "Pour leur premier Noël marié, un cadeau commun a plus de sens et marque le début de leur vie à deux. Rien n'empêche d'ajouter une petite attention personnelle si vous êtes très proche de l'un d'eux.")],
   short="Cadeau Noël jeunes mariés")
+
+AUTO_META['airfryer-liste-de-mariage/'] = ('🏆', 'miel')
+g("airfryer-liste-de-mariage/",
+  "Air fryer pour une liste de mariage 2026 : top 8 grand format",
+  "Quel air fryer mettre sur sa liste de mariage ? Notre top 8 des grands formats",
+  "Ninja, Philips, Moulinex, Tefal, Cosori : 8 air fryers grand format pour votre liste de mariage, double tiroir ou grand panier, comparés sur fiches.",
+  """
+<p><strong>En bref</strong> : pour une liste de mariage, l'air fryer le plus pratique à deux comme pour recevoir est un modèle à double tiroir d'au moins 7,6 litres, comme le Ninja Foodi Dual Zone AF300EU (2 tiroirs de 3,8 L). Si vous recevez souvent, le Moulinex Dual Easy Fry XXL monte à 11 litres au total, et le Ninja FlexDrawer AF500EU offre un grand tiroir de 10,4 litres qui se sépare en deux. Pour une petite cuisine, un panier unique de 6 litres comme le Cosori TurboBlaze suffit à deux.</p>
+<p>L'air fryer, ou friteuse sans huile, est devenu l'un des cadeaux que les couples ajoutent le plus volontiers à leur liste : il sert presque tous les soirs, remplace souvent le four pour les petites quantités et se partage bien entre plusieurs invités. Chez Ma liste mariage, nous avons retenu huit modèles grand format vendus en France, de 6 à 11 litres, et nous les avons classés selon le couple à qui ils conviennent.</p>
+{CTA}
+<p class="note"><strong>Comment nous avons fait cette sélection</strong> : à partir des fiches publiées par les fabricants et les revendeurs, sans test en main. Les données viennent du site Tefal et des pages produit de Boulanger, Fnac et E.Leclerc. Nous n'indiquons aucun prix, car ils changent trop souvent. Quand une donnée manque ou que les fiches se contredisent, nous écrivons « non précisé ».</p>
+
+<h2>Pourquoi un air fryer est un bon cadeau de mariage ?</h2>
+<p>Parce qu'il change vraiment le quotidien d'un jeune couple. Le soir, on ne lance pas un grand four pour deux filets de poulet et une poignée de légumes : l'air fryer chauffe vite, cuit avec peu ou pas de matière grasse, et la plupart des paniers passent au lave-vaisselle. Avec deux tiroirs, on prépare le plat et l'accompagnement en même temps, et ils sont prêts ensemble.</p>
+<p>C'est aussi un cadeau de prix moyen, que l'on peut financer à deux ou trois invités sans que personne ne se sente obligé. Notre conseil : choisissez un modèle d'au moins 7 litres, même si vous n'êtes que deux. Les petits paniers de 3 ou 4 litres deviennent vite trop justes dès que vous invitez des amis ou que la famille s'agrandit.</p>
+
+<h2>Les 8 air fryers en un coup d'œil</h2>
+<table><thead><tr><th>Modèle</th><th>Capacité</th><th>Tiroirs</th><th>Puissance</th><th>Programmes</th><th>Idéal pour</th></tr></thead><tbody>
+<tr><td>Ninja Foodi Dual Zone AF300EU</td><td>7,6 L (2 x 3,8 L)</td><td>2</td><td>2 400 W</td><td>6 fonctions</td><td>Notre choix pour la plupart des couples</td></tr>
+<tr><td>Ninja Foodi FlexDrawer AF500EU</td><td>10,4 L (2 x 5,2 L)</td><td>1, séparable</td><td>2 470 W</td><td>7 fonctions</td><td>Cuire un poulet entier ou deux plats</td></tr>
+<tr><td>Moulinex Dual Easy Fry XXL EZ942HF0</td><td>11 L</td><td>2</td><td>2 700 W</td><td>7 programmes</td><td>Les couples qui reçoivent souvent</td></tr>
+<tr><td>Philips Série 3000 double panier NA352/00</td><td>9 L (6 L + 3 L)</td><td>2</td><td>2 750 W</td><td>8 programmes</td><td>Un grand plat et un petit accompagnement</td></tr>
+<tr><td>Tefal Dual Easy Fry &amp; Grill EY905B10</td><td>8,3 L (5,2 L + 3,1 L)</td><td>2</td><td>2 700 W</td><td>8 programmes</td><td>Griller et frire dans le même appareil</td></tr>
+<tr><td>Philips Connecté XXL Série 5000 HD9285</td><td>7,2 L</td><td>1</td><td>2 000 W</td><td>16 fonctions, Wi-Fi</td><td>Les couples qui aiment les applis</td></tr>
+<tr><td>Cosori TurboBlaze 6 L</td><td>6 L</td><td>1</td><td>1 725 W</td><td>9 fonctions</td><td>Petite cuisine, couple sans enfant</td></tr>
+<tr><td>Russell Hobbs SatisFry Snappi 27290-56</td><td>8,5 L</td><td>2</td><td>1 800 W</td><td>Non précisé</td><td>Un double tiroir moins puissant</td></tr>
+</tbody></table>
+<p>Pour lire ce tableau : la capacité totale compte moins que la taille de chaque tiroir. Deux tiroirs de 3,8 litres ne permettent pas de cuire un poulet entier, alors qu'un grand tiroir de 5 litres ou plus, oui.</p>
+
+<h2>1. Ninja Foodi Dual Zone AF300EU : notre choix</h2>
+<p><strong>Pour qui ?</strong> Le couple qui veut un air fryer à deux tiroirs fiable, pour cuisiner tous les jours à deux et recevoir deux amis de temps en temps.</p>
+<ul>
+<li><strong>Points forts</strong> : deux tiroirs indépendants de 3,8 litres, soit 7,6 litres au total, et une capacité de 2 kg de frites selon la fiche Boulanger. Six fonctions (frire, rôtir, réchauffer, cuire, cuire comme au four, déshydrater), de 40 à 240 °C. Les deux zones peuvent cuire deux aliments différents et se terminer en même temps. Cuve compatible lave-vaisselle, garantie 2 ans.</li>
+<li><strong>Données utiles</strong> : 2 400 W, 37,5 x 31,5 x 35 cm, 8,2 kg.</li>
+<li><strong>Limites</strong> : chaque tiroir reste étroit, trop petit pour une volaille entière. Présence d'une fenêtre de cuisson non précisée sur la fiche consultée.</li>
+</ul>
+<p>Notre conseil : c'est le modèle que nous mettrions en premier sur une liste, parce qu'il couvre les repas à deux de la semaine comme le dîner du samedi soir.</p>
+<p><a href="{AMZ:Ninja Foodi Dual Zone AF300EU}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>2. Ninja Foodi FlexDrawer AF500EU : le grand tiroir qui se coupe en deux</h2>
+<p><strong>Pour qui ?</strong> Le couple qui veut pouvoir rôtir un poulet entier un dimanche et cuire deux plats séparés le reste de la semaine.</p>
+<ul>
+<li><strong>Points forts</strong> : un seul grand tiroir de 10,4 litres, avec un séparateur vertical amovible qui crée deux zones de 5,2 litres. Sept fonctions, dont Max Crisp, rôtir, cuire au four, déshydrater et une fonction pour faire lever les pâtes. Panier et plaque grill compatibles lave-vaisselle, garantie 2 ans.</li>
+<li><strong>Données utiles</strong> : 2 470 W, 32,7 x 31,6 x 49,3 cm, 9,4 kg. Existe en noir, en blanc et en noir et cuivre.</li>
+<li><strong>Limites</strong> : près de 50 cm de profondeur, à mesurer avant de l'ajouter si votre plan de travail est petit. Capacité en kilos non précisée.</li>
+</ul>
+<p><a href="{AMZ:Ninja Foodi FlexDrawer AF500EU}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>3. Moulinex Dual Easy Fry XXL EZ942HF0 : le plus grand</h2>
+<p><strong>Pour qui ?</strong> Le couple qui reçoit souvent famille et amis, ou qui prévoit d'avoir des enfants bientôt.</p>
+<ul>
+<li><strong>Points forts</strong> : 11 litres au total répartis sur deux tiroirs, 1,4 kg de frites selon la fiche Boulanger. Sept programmes (frites, poulet, légumes, poisson, desserts, déshydratation, manuel) de 40 à 200 °C, avec une cuisson synchronisée pour que les deux tiroirs finissent ensemble. Écran tactile, panier et cuve au lave-vaisselle. Garantie 2 ans, pièces disponibles 15 ans selon le revendeur.</li>
+<li><strong>Données utiles</strong> : 2 700 W, 38 x 33 x 45,8 cm, 8,14 kg. Existe aussi en gris foncé (EZ942BF0).</li>
+<li><strong>Limites</strong> : contenance exacte du second tiroir non précisée de façon claire (la fiche se contredit). Encombrant pour une petite cuisine.</li>
+</ul>
+<p><a href="{AMZ:Moulinex Dual Easy Fry XXL EZ942HF0}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>4. Philips Série 3000 double panier NA352/00 : un grand et un petit tiroir</h2>
+<p><strong>Pour qui ?</strong> Le couple qui cuisine souvent un plat principal copieux et un petit accompagnement à côté.</p>
+<ul>
+<li><strong>Points forts</strong> : deux paniers de tailles différentes, 6 litres et 3 litres, soit 9 litres au total. Huit programmes (frites fraîches ou surgelées, poulet, viande, légumes, poisson, gâteaux, réchauffage). Revêtement céramique antiadhésif selon Boulanger. Panier et plaque au lave-vaisselle, garantie 2 ans, pièces disponibles 11 ans.</li>
+<li><strong>Données utiles</strong> : 2 750 W, le plus puissant de cette sélection, 9,6 kg, 1 kg de frites.</li>
+<li><strong>Limites</strong> : dimensions non précisées de façon fiable sur la fiche consultée. Mesurez la place avant de l'ajouter à la liste.</li>
+</ul>
+<p><a href="{AMZ:Philips Airfryer double panier NA352/00}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>5. Tefal Dual Easy Fry &amp; Grill EY905B10 : air fryer et grill</h2>
+<p><strong>Pour qui ?</strong> Le couple qui aime les grillades et veut des marques de grill sur la viande ou les légumes sans sortir la plancha.</p>
+<ul>
+<li><strong>Points forts</strong> : un tiroir XXL de 5,2 litres et un second de 3,1 litres, soit 8,3 litres, avec une plaque gril. Huit programmes et cinq fonctions (frire, griller, rôtir, cuire, déshydrater) selon le site Tefal. Tiroirs et plaque gril au lave-vaisselle. Garantie 2 ans et réparabilité 15 ans annoncée par la marque.</li>
+<li><strong>Données utiles</strong> : 2 700 W, pas de hublot selon la fiche du fabricant.</li>
+<li><strong>Limites</strong> : capacité en kilos non précisée de façon claire (deux chiffres différents sur la fiche). Dimensions et poids non précisés.</li>
+</ul>
+<p><a href="{AMZ:Tefal Dual Easy Fry Grill EY905B10}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>6. Philips Connecté XXL Série 5000 HD9285 : le connecté à grand panier</h2>
+<p><strong>Pour qui ?</strong> Le couple qui aime piloter la cuisine depuis son téléphone et suivre des recettes guidées.</p>
+<ul>
+<li><strong>Points forts</strong> : un grand panier de 7,2 litres, 1,4 kg selon la fiche Fnac. Seize fonctions et une connexion Wi-Fi avec l'application HomeID de Philips. Panier antiadhésif Quick Clean, toutes les pièces amovibles au lave-vaisselle. Garantie 2 ans, pièces disponibles 11 ans.</li>
+<li><strong>Données utiles</strong> : 2 000 W, 6,66 kg. Existe en plusieurs versions (HD9285/96, HD9285/93 avec accessoire).</li>
+<li><strong>Limites</strong> : un seul panier, donc un seul plat à la fois. Dimensions non précisées de façon fiable sur la fiche consultée.</li>
+</ul>
+<p><a href="{AMZ:Philips Airfryer Connecté XXL HD9285}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>7. Cosori TurboBlaze 6 L : le plus compact</h2>
+<p><strong>Pour qui ?</strong> Le couple qui vit dans un appartement avec peu de plan de travail et cuisine surtout à deux.</p>
+<ul>
+<li><strong>Points forts</strong> : un panier de 6 litres pour 1,1 kg de frites, neuf fonctions (frire, rôtir, griller, réchauffer, cuire, cuire comme au four, déshydrater, maintenir au chaud). C'est le plus petit et le plus léger de la sélection : 30 x 36,5 x 30 cm et 6 kg selon la fiche Boulanger de la version Chef Edition. Panier et plaque au lave-vaisselle.</li>
+<li><strong>Données utiles</strong> : 1 725 W, garantie légale de 2 ans.</li>
+<li><strong>Limites</strong> : un seul panier. Plusieurs versions coexistent (dont une à revêtement céramique) : vérifiez la référence avant de l'ajouter à votre liste.</li>
+</ul>
+<p><a href="{AMZ:Cosori TurboBlaze 6L air fryer}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>8. Russell Hobbs SatisFry Snappi 27290-56 : le double tiroir plus sobre</h2>
+<p><strong>Pour qui ?</strong> Le couple qui veut deux tiroirs pour cuisiner plat et accompagnement, sans chercher la puissance maximale.</p>
+<ul>
+<li><strong>Points forts</strong> : deux tiroirs, 8,5 litres au total, revêtement antiadhésif. Fiche Amazon annonçant un écran tactile, la synchronisation des temps de cuisson et l'ajout d'aliments en cours de route.</li>
+<li><strong>Données utiles</strong> : 1 800 W, 6,8 kg selon la fiche E.Leclerc.</li>
+<li><strong>Limites</strong> : c'est le modèle le moins bien documenté de notre sélection : nombre de programmes, passage au lave-vaisselle et dimensions non précisés sur la fiche revendeur consultée.</li>
+</ul>
+<p><a href="{AMZ:Russell Hobbs SatisFry Snappi 27290-56}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></p>
+
+<h2>Comment choisir l'air fryer de votre liste de mariage</h2>
+<h3>Un ou deux tiroirs ?</h3>
+<p>Deux tiroirs, si vous cuisinez souvent un plat et son accompagnement : chacun a son temps et sa température, et la plupart des modèles savent les faire finir en même temps. Un seul grand panier, si vous voulez rôtir une volaille entière ou cuire de grandes quantités d'un même aliment. Le Ninja FlexDrawer fait les deux grâce à son séparateur.</p>
+<h3>Quelle capacité pour un couple ?</h3>
+<p>À deux, 6 litres suffisent au quotidien. Dès que vous recevez, visez 7,6 litres ou plus. Pour une famille à venir, les modèles de 9 à 11 litres évitent de racheter un appareil dans quelques années.</p>
+<h3>La place dans la cuisine</h3>
+<p>C'est le critère le plus oublié. Un air fryer grand format reste souvent sur le plan de travail : mesurez la largeur et surtout la profondeur, et laissez de l'espace autour pour l'air chaud qui sort à l'arrière. Les modèles de cette sélection vont de 30 cm de large pour le Cosori à près de 50 cm de profondeur pour le Ninja FlexDrawer.</p>
+<h3>L'entretien</h3>
+<p>Vérifiez que les paniers et plaques passent au lave-vaisselle : c'est le cas de presque tous les modèles ci-dessus. Le revêtement antiadhésif dure plus longtemps avec des ustensiles en silicone ou en bois. <a href="{AMZ:ustensiles silicone air fryer}" rel="sponsored nofollow noopener" target="_blank">Voir les ustensiles et moules en silicone pour air fryer</a></p>
+
+<h2>Quoi mettre à côté sur la liste ?</h2>
+<p>Un air fryer s'accompagne bien de petits cadeaux à prix doux, que les invités qui ont un budget plus serré seront contents de trouver : feuilles de papier cuisson perforées, moules en silicone, un livre de recettes pour air fryer. Pour équilibrer toute votre liste, parcourez notre <a href="{R}checklist/">checklist par pièce</a> et nos idées sur <a href="{R}que-mettre-dans-une-liste-de-mariage/">que mettre dans une liste de mariage</a>. Si vous hésitez entre plusieurs gros appareils de cuisine, comparez aussi avec notre <a href="{R}meilleure-plancha/">top des planchas pour une liste de mariage</a> et notre <a href="{R}meilleur-robot-patissier/">sélection de robots pâtissiers</a>. Et pour savoir où créer la liste, voyez notre <a href="{R}ou-faire-sa-liste-de-mariage/">comparatif des solutions</a>.</p>
+<p><a href="{AMZ:livre recettes air fryer}" rel="sponsored nofollow noopener" target="_blank">Voir les livres de recettes pour air fryer</a></p>
+""",
+  faq=[("Pourquoi offrir un air fryer pour un mariage ?", "Parce qu'il sert presque tous les jours, à deux comme pour recevoir, et qu'il dure plusieurs années. C'est un cadeau de prix moyen que deux ou trois invités peuvent financer ensemble, et qui fait souvent partie des premiers achats d'un couple qui s'installe."),
+       ("Quelle taille d'air fryer choisir pour un couple ?", "Un panier de 6 litres suffit pour cuisiner à deux au quotidien. Si vous recevez souvent ou prévoyez d'agrandir la famille, visez au moins 7,6 litres, idéalement en double tiroir pour cuire le plat et l'accompagnement en même temps."),
+       ("Air fryer à un ou deux tiroirs : que choisir ?", "Deux tiroirs pour cuire deux aliments différents qui finissent ensemble, un grand tiroir unique pour rôtir une volaille entière. Un modèle à séparateur amovible, comme le Ninja FlexDrawer AF500EU, permet les deux."),
+       ("Un air fryer remplace-t-il le four ?", "Pour les petites quantités, souvent oui : il chauffe plus vite qu'un grand four. Pour un gros rôti, un gratin familial ou plusieurs plaques de biscuits, le four reste utile. Beaucoup de couples gardent les deux.")],
+  short="Top 8 air fryers liste de mariage")
