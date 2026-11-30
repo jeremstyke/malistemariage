@@ -42,7 +42,7 @@ t(slug='calculateur-budget-mariage/',
   title="Calculateur de budget mariage : répartition par poste",
   h1="Calculateur de budget mariage",
   short="Budget mariage",
-  desc="Répartissez votre budget de mariage entre les postes : réception, tenues, photo, musique, décoration, alliances. Ajustez les pourcentages, le calcul est immédiat.",
+  desc="Répartissez votre budget de mariage : réception, tenues, photo, musique, décoration, alliances. Ajustez les pourcentages, le calcul est immédiat.",
   emoji='💶', tint='miel',
   tool="""<form id="t-budget" class="accf tool-form">
 <label>Budget total (en euros)<input type="number" id="t-total" min="0" step="100" inputmode="numeric" required></label>

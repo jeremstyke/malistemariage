@@ -2831,7 +2831,7 @@ AUTO_META['retroplanning-mariage-a-imprimer/'] = ('🗓️', 'menthe')
 g("retroplanning-mariage-a-imprimer/",
   "Rétroplanning mariage à imprimer : la checklist PDF gratuite",
   "Rétroplanning de mariage à imprimer",
-  "Le rétroplanning de mariage à imprimer et à cocher, de 12 mois avant aux remerciements : lieu, prestataires, faire-part, mairie, liste. PDF gratuit sur une page.",
+  "Le rétroplanning de mariage à imprimer et à cocher, de 12 mois avant aux remerciements : lieu, prestataires, faire-part, mairie, liste. PDF gratuit.",
   """
 <p>Voici un rétroplanning de mariage à imprimer, sur une seule page : toutes les grandes étapes de 12 mois avant jusqu'aux remerciements, avec une case à cocher pour chacune. Il se glisse dans votre classeur de mariage ou s'affiche sur le frigo, pour voir d'un coup d'œil ce qui reste à faire.</p>
 <p><a class="btn" href="{R}assets/retroplanning-mariage.pdf" download>Télécharger le rétroplanning (PDF, 1 page)</a></p>
