@@ -3215,3 +3215,62 @@ g("airfryer-liste-de-mariage/",
        ("Air fryer à un ou deux tiroirs : que choisir ?", "Deux tiroirs pour cuire deux aliments différents qui finissent ensemble, un grand tiroir unique pour rôtir une volaille entière. Un modèle à séparateur amovible, comme le Ninja FlexDrawer AF500EU, permet les deux."),
        ("Un air fryer remplace-t-il le four ?", "Pour les petites quantités, souvent oui : il chauffe plus vite qu'un grand four. Pour un gros rôti, un gratin familial ou plusieurs plaques de biscuits, le four reste utile. Beaucoup de couples gardent les deux.")],
   short="Top 8 air fryers liste de mariage")
+
+AUTO_META['cadeau-couple-qui-s-installe/'] = ('🏠', 'menthe')
+g("cadeau-couple-qui-s-installe/",
+  "Cadeau pour un couple qui s'installe : idées par pièce et budget",
+  "Quel cadeau offrir à un couple qui s'installe dans son premier logement ?",
+  "Cadeau pour un couple qui s'installe : idées utiles pièce par pièce et par budget, ce qui manque vraiment dans un premier logement et les erreurs à éviter.",
+  """
+<p><strong>En bref</strong> : pour un couple qui s'installe, le meilleur cadeau est un objet du quotidien qu'il n'a pas encore et qu'il n'achèterait pas tout de suite lui-même : une bonne poêle, une boîte à outils, une parure de lit, un aspirateur. Comptez moins de 30 € pour une attention utile, 30 à 100 € pour un vrai équipement, et plus de 100 € pour un gros appareil offert à plusieurs. Avant d'acheter, demandez-leur ce qui manque : un premier logement a souvent des trous inattendus.</p>
+<p>Un premier appartement à deux, c'est rarement un logement vide. Chacun arrive avec ses affaires, et le couple se retrouve avec trois tire-bouchons mais pas d'escabeau, deux théières mais aucune vraie casserole. Votre cadeau sera d'autant plus apprécié qu'il comble l'un de ces manques. Chez Ma liste mariage, nous conseillons de penser pièce par pièce : c'est la façon la plus simple de repérer ce qui sert vraiment.</p>
+{CTA}
+<h2>Les idées en un coup d'œil</h2>
+<table><thead><tr><th>Pièce</th><th>Moins de 30 €</th><th>30 à 100 €</th><th>Plus de 100 €, à plusieurs</th></tr></thead><tbody>
+<tr><td>Cuisine</td><td>Couteau d'office, planche à découper, boîtes de conservation</td><td>Poêle de qualité, cocotte, set de couteaux</td><td>Robot pâtissier, machine à café à grain</td></tr>
+<tr><td>Chambre</td><td>Taies d'oreiller, réveil</td><td>Parure de lit, plaid, oreillers</td><td>Couette de qualité, linge de lit complet</td></tr>
+<tr><td>Salle de bain</td><td>Tapis de bain, porte-serviettes</td><td>Lot de serviettes épaisses, pèse-personne</td><td>Sèche-serviettes d'appoint</td></tr>
+<tr><td>Entretien</td><td>Escabeau pliant, kit de ménage</td><td>Boîte à outils garnie, perceuse sans fil</td><td>Aspirateur balai, centrale vapeur</td></tr>
+<tr><td>Salon</td><td>Plante d'intérieur, bougies</td><td>Lampe d'appoint, jeu de société</td><td>Enceinte, petit meuble choisi avec eux</td></tr>
+</tbody></table>
+
+<h2>Cuisine : la pièce où il manque le plus de choses</h2>
+<p>Dans un premier logement, la cuisine est presque toujours équipée au minimum : une poêle fatiguée, des couverts dépareillés, des ustensiles récupérés. C'est là que votre cadeau servira le plus souvent. Une bonne poêle ou une cocotte en fonte font partie des cadeaux qu'on garde dix ans ou plus. Si vous visez la cocotte, notre <a href="{R}meilleure-cocotte-en-fonte/">sélection de cocottes en fonte</a> compare les modèles et les tailles.</p>
+<p><a href="{AMZ:poele inox induction 28 cm}" rel="sponsored nofollow noopener" target="_blank">Voir les poêles en inox</a></p>
+<p>Moins attendu mais très utile : un lot de boîtes de conservation en verre. Les couples qui cuisinent pour deux préparent souvent de grandes quantités et gardent les restes pour le lendemain.</p>
+<p><a href="{AMZ:boites de conservation verre couvercle lot}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes de conservation en verre</a></p>
+
+<h2>Chambre : dormir bien dès la première nuit</h2>
+<p>Un nouveau lit, ou un lit plus grand que celui de l'un des deux, veut dire de nouvelles tailles de draps. C'est un piège classique : le couple achète un lit de 160 cm et n'a que des draps pour 140. Avant d'offrir une parure, demandez simplement la taille du matelas. Pour une couette, regardez aussi la saison : nos conseils pour choisir une <a href="{R}couette-liste-de-mariage/">couette de qualité</a> expliquent les grammages et les garnissages.</p>
+<p><a href="{AMZ:parure de lit 160x200 coton}" rel="sponsored nofollow noopener" target="_blank">Voir les parures de lit en coton</a></p>
+
+<h2>Entretien et bricolage : le cadeau auquel personne ne pense</h2>
+<p>Le jour de l'emménagement, tout le monde cherche un tournevis. Une boîte à outils garnie (marteau, tournevis, clés, mètre, niveau) est un cadeau peu glamour qui sert dès la première étagère à fixer. Une perceuse sans fil va encore plus loin pour un couple qui veut accrocher cadres et rideaux. Ajoutez un escabeau pliant si le logement a de hauts plafonds.</p>
+<p><a href="{AMZ:boite a outils complete maison}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes à outils garnies</a></p>
+<p>Côté sécurité, un détail compte : selon service-public.fr, tout logement doit être équipé d'au moins un détecteur de fumée. Si leur appartement n'en a qu'un, un deuxième pour l'étage ou le couloir des chambres est un petit cadeau malin.</p>
+<p>Pour le ménage, l'aspirateur reste le gros achat que les jeunes couples repoussent. Notre guide pour <a href="{R}comment-choisir-aspirateur-balai/">choisir un aspirateur balai</a> vous aidera si vous l'offrez à plusieurs.</p>
+<p><a href="{AMZ:aspirateur balai sans fil}" rel="sponsored nofollow noopener" target="_blank">Voir les aspirateurs balais</a></p>
+
+<h2>Salle de bain et salon : les touches qui font un chez-soi</h2>
+<p>Un lot de serviettes épaisses assorties change une salle de bain où chacun a apporté les siennes, de toutes les couleurs. Au salon, une plante d'intérieur facile, une lampe d'appoint ou un plaid rendent le logement chaleureux sans encombrer. Ce sont de bons cadeaux quand vous ne connaissez pas bien leurs goûts : restez sur des couleurs neutres.</p>
+<p><a href="{AMZ:serviettes de bain coton epaisses lot}" rel="sponsored nofollow noopener" target="_blank">Voir les lots de serviettes de bain</a></p>
+
+<h2>Un couple qui s'installe et se marie : pensez à la liste</h2>
+<p>Beaucoup de couples s'installent dans l'année de leur mariage, ou se marient alors qu'ils vivent déjà ensemble. Dans les deux cas, leur liste de mariage est souvent le meilleur guide : elle dit exactement ce qui leur manque. Si le couple n'en a pas encore, notre page sur la <a href="{R}liste-de-mariage-quand-on-vit-deja-ensemble/">liste de mariage quand on vit déjà ensemble</a> montre comment en faire une liste d'installation, et notre <a href="{R}checklist/">checklist pièce par pièce</a> l'aide à ne rien oublier.</p>
+<p>Pour un gros cadeau à plusieurs, décidez d'abord de la participation de chacun, puis choisissez. Si vous êtes nombreux dans la famille à vouloir les gâter pour Noël, un <a href="https://qui-offre-a-qui.fr/pere-noel-secret-famille/">Père Noël secret en famille</a>, tiré au sort gratuitement en 2 minutes, évite que trois personnes offrent la même chose.</p>
+
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>La déco trop personnelle.</strong> Un tableau ou un vase très marqué risque de ne pas aller avec leur intérieur. Gardez la déco pour ceux dont vous connaissez bien les goûts.</li>
+<li><strong>Le gros appareil déjà acheté.</strong> Machine à café, micro-ondes, aspirateur : vérifiez avant, beaucoup de couples les achètent dès le premier mois.</li>
+<li><strong>L'objet encombrant pour un petit logement.</strong> Dans un studio ou un deux-pièces, chaque centimètre compte : préférez ce qui se range facilement.</li>
+<li><strong>Oublier le ticket cadeau.</strong> Joignez-le toujours : un achat en ligne ouvre en principe un droit de rétractation de 14 jours, mais un échange simple évite toute gêne.</li>
+</ul>
+<p>Vous cherchez des idées pour un budget serré ? Notre page <a href="{R}liste-de-mariage-petit-budget/">liste de mariage petit budget</a> rassemble des cadeaux utiles à prix doux, qui conviennent aussi très bien à une crémaillère.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F19950" rel="noopener" target="_blank">service-public.gouv.fr, détecteur de fumée dans le logement</a>.</p>
+""",
+  faq=[("Quel cadeau offrir à un couple qui s'installe ?", "Un objet utile qu'il n'a pas encore : une bonne poêle ou une cocotte pour la cuisine, une parure de lit à la bonne taille, une boîte à outils garnie ou un aspirateur offert à plusieurs. Le plus sûr reste de leur demander ce qui manque dans leur nouveau logement."),
+       ("Combien dépenser pour un cadeau de crémaillère ?", "Il n'y a pas de règle. Une attention utile à moins de 30 € fait plaisir, un vrai équipement coûte souvent entre 30 et 100 €, et les gros appareils se partagent à plusieurs. Restez dans un budget confortable pour vous."),
+       ("Quel cadeau utile pour un premier appartement ?", "Les cadeaux les plus utiles sont ceux auxquels le couple ne pense pas : une boîte à outils, un escabeau, des boîtes de conservation, un deuxième détecteur de fumée. Ils servent dès les premiers jours dans le logement."),
+       ("Faut-il offrir de la décoration à un couple qui emménage ?", "Seulement si vous connaissez bien leurs goûts. Sinon, préférez un objet utile ou une touche neutre comme une plante d'intérieur ou un plaid, qui va avec presque tous les intérieurs.")],
+  short="Cadeau couple qui s'installe")
