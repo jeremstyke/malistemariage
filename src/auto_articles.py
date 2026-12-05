@@ -3099,7 +3099,7 @@ AUTO_META['airfryer-liste-de-mariage/'] = ('🏆', 'miel')
 g("airfryer-liste-de-mariage/",
   "Air fryer pour une liste de mariage 2026 : top 8 grand format",
   "Quel air fryer mettre sur sa liste de mariage ? Notre top 8 des grands formats",
-  "Ninja, Philips, Moulinex, Tefal, Cosori : 8 air fryers grand format pour votre liste de mariage, double tiroir ou grand panier, comparés sur fiches.",
+  "Ninja, Philips, Moulinex, Tefal, Cosori : 8 air fryers grand format pour votre liste de mariage, double tiroir ou grand panier, comparés sur fiches techniques.",
   """
 <p><strong>En bref</strong> : pour une liste de mariage, l'air fryer le plus pratique à deux comme pour recevoir est un modèle à double tiroir d'au moins 7,6 litres, comme le Ninja Foodi Dual Zone AF300EU (2 tiroirs de 3,8 L). Si vous recevez souvent, le Moulinex Dual Easy Fry XXL monte à 11 litres au total, et le Ninja FlexDrawer AF500EU offre un grand tiroir de 10,4 litres qui se sépare en deux. Pour une petite cuisine, un panier unique de 6 litres comme le Cosori TurboBlaze suffit à deux.</p>
 <p>L'air fryer, ou friteuse sans huile, est devenu l'un des cadeaux que les couples ajoutent le plus volontiers à leur liste : il sert presque tous les soirs, remplace souvent le four pour les petites quantités et se partage bien entre plusieurs invités. Chez Ma liste mariage, nous avons retenu huit modèles grand format vendus en France, de 6 à 11 litres, et nous les avons classés selon le couple à qui ils conviennent.</p>
