@@ -450,7 +450,7 @@ g("idees-cadeau-de-mariage/",
   short="Idées cadeau de mariage")
 
 g("remerciements-mariage/",
-  "Remerciements mariage : textes pour les cadeaux",
+  "Remerciements mariage : textes et modèles pour les cadeaux",
   "Remerciements de mariage : textes pour les cadeaux",
   "Comment remercier vos invités pour leurs cadeaux de mariage : délai, carte ou message, et modèles de textes à personnaliser.",
   """
