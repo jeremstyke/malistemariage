@@ -141,7 +141,7 @@ g("liste-de-mariage-a-imprimer/",
 <tr><td>Checklist en ligne</td><td>Préparation à deux</td><td>Sauvegarde, liens vers les articles</td></tr>
 <tr><td>Liste Amazon</td><td>Tous les invités</td><td>Achat direct, pas de doublons</td></tr>
 </tbody></table>
-<p>Pour que l'invité retrouve votre liste en ligne depuis le papier, imprimez son lien en clair ou sous forme de QR code en bas de la page : un QR code se crée gratuitement sur <a href="https://hoplien.fr/guides/creer-un-qr-code-gratuit/?src=malistedemariage">Hoplien</a>.</p>
+<p>Pour que l'invité retrouve votre liste en ligne depuis le papier, imprimez son lien en clair ou sous forme de QR code en bas de la page : un QR code se crée gratuitement en ligne en quelques secondes.</p>
 <h2>Une liste papier pour les cadeaux de Noël</h2>
 <p>Si vous vous mariez l'an prochain, les fêtes de fin d'année sont un bon moment pour sortir la liste imprimée en famille : les grands-parents la regardent tranquillement, et vous notez leurs idées. Le jour où ils veulent offrir, un proche commande pour eux depuis la liste en ligne.</p>
 """,
