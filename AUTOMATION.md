@@ -1,4 +1,4 @@
-RÉOUVERTURE DU 7 DÉC 2026 (Jeremy, 12h58, PRIORITAIRE sur tout ce qui suit) : Ma liste mariage avait été fermé le matin du 7 déc puis rouvert. Hoplien, Adresse temporaire, Encarto et CVLibre sont FERMÉS : aucun lien vers eux, aucun script Encarto, jamais de lien hoplien.fr. Sites frères ouverts : Ma liste bébé, Vieillir chez soi, Les oiseaux du jardin et Qui offre à qui. Rythme : 3 pages par semaine (lundi, mercredi, vendredi), faites par la tâche de publication de 9h30 (procédure ci-dessous), le dimanche contrôles.
+RÉOUVERTURE DU 7 DÉC 2026 (Jeremy, 12h58, PRIORITAIRE sur tout ce qui suit) : Ma liste mariage avait été fermé le matin du 7 déc puis rouvert. Hoplien, Adresse temporaire, Encarto et CVLibre sont FERMÉS : aucun lien vers eux, aucun script Encarto, jamais de lien hoplien.fr. Sites frères ouverts : Ma liste bébé, Vieillir chez soi, Les oiseaux du jardin et Qui offre à qui. Rythme : 1 page par jour du lundi au samedi, faite par la tâche de publication de 9h30 (procédure ci-dessous), le dimanche contrôles.
 
 # Article automatique tous les 2 jours (Ma liste mariage, malistedemariage.fr)
 
