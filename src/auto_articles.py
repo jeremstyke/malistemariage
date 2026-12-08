@@ -3274,3 +3274,78 @@ g("cadeau-couple-qui-s-installe/",
        ("Quel cadeau utile pour un premier appartement ?", "Les cadeaux les plus utiles sont ceux auxquels le couple ne pense pas : une boîte à outils, un escabeau, des boîtes de conservation, un deuxième détecteur de fumée. Ils servent dès les premiers jours dans le logement."),
        ("Faut-il offrir de la décoration à un couple qui emménage ?", "Seulement si vous connaissez bien leurs goûts. Sinon, préférez un objet utile ou une touche neutre comme une plante d'intérieur ou un plaid, qui va avec presque tous les intérieurs.")],
   short="Cadeau couple qui s'installe")
+
+AUTO_META['quel-robot-patissier-pour-une-liste-de-mariage/'] = ('🧁', 'miel')
+g("quel-robot-patissier-pour-une-liste-de-mariage/",
+  "Quel robot pâtissier mettre sur sa liste de mariage ?",
+  "Quel robot pâtissier choisir pour sa liste de mariage, et comment le faire offrir à plusieurs ?",
+  "Robot pâtissier sur une liste de mariage : quels critères regarder (bol, puissance, accessoires, encombrement), à quel budget, et comment l'organiser en cadeau de groupe.",
+  """
+<p><strong>En bref</strong> : un robot pâtissier est l'un des cadeaux les plus demandés sur les listes de mariage, parce qu'il dure des années et que peu de couples l'achètent pour eux-mêmes. Avant de l'ajouter, vérifiez trois choses : la place sur votre plan de travail, la taille du bol selon le nombre de personnes pour qui vous cuisinez, et les accessoires dont vous aurez vraiment besoin. Comme c'est un gros cadeau, prévoyez qu'il soit offert à plusieurs.</p>
+<p>Le robot pâtissier fait rêver sur la liste, puis finit parfois dans un placard faute de place ou parce qu'il ne correspond pas à la façon de cuisiner du couple. Bien choisi, au contraire, il sert chaque semaine : pâte à pain, brioche, blancs en neige, purée, pâte à pizza. Voici comment choisir le bon modèle pour votre liste, et comment le faire financer par vos invités sans gêne.</p>
+{CTA}
+<h2>Les critères en un coup d'œil</h2>
+<table><thead><tr><th>Critère</th><th>Pour un couple</th><th>Pour une famille ou des repas nombreux</th><th>À vérifier</th></tr></thead><tbody>
+<tr><td>Capacité du bol</td><td>Environ 4 à 5 litres</td><td>6 litres et plus</td><td>La capacité réelle de pâte, souvent indiquée par le fabricant</td></tr>
+<tr><td>Puissance</td><td>Suffisante pour des pâtes légères et des gâteaux</td><td>Plus élevée pour les pâtes à pain lourdes</td><td>La qualité du moteur compte autant que les watts affichés</td></tr>
+<tr><td>Encombrement</td><td>Compact, rangé sur le plan de travail</td><td>Plus haut et plus lourd</td><td>La hauteur sous les placards hauts</td></tr>
+<tr><td>Accessoires</td><td>Fouet, crochet, batteur</td><td>Hachoir, laminoir à pâtes, blender</td><td>Les accessoires vendus à part, à ajouter à la liste</td></tr>
+</tbody></table>
+<h2>Commencez par la place disponible</h2>
+<p>C'est le critère qu'on oublie le plus souvent. Un robot pâtissier est lourd : on ne le sort pas d'un placard chaque fois qu'on veut faire une pâte. S'il ne reste pas sur le plan de travail, il servira beaucoup moins. Mesurez l'espace libre et surtout la hauteur sous les placards hauts : sur les modèles à tête basculante, il faut pouvoir relever la tête pour retirer le bol.</p>
+<p>Dans un petit appartement, un modèle compact ou un batteur sur socle peut être un meilleur choix qu'un grand robot. Ce n'est pas un aveu de faiblesse : c'est le cadeau qui servira.</p>
+<h2>La taille du bol selon votre façon de cuisiner</h2>
+<p>Un bol trop grand travaille mal les petites quantités, un bol trop petit déborde avec une pâte à pain pour huit. Pensez à vos usages réels :</p>
+<ul>
+<li><strong>Gâteaux, crêpes, desserts pour deux à quatre</strong> : un bol moyen suffit largement.</li>
+<li><strong>Pain maison chaque semaine, grandes tablées</strong> : visez un bol plus grand et un moteur robuste, la pâte à pain demande beaucoup d'effort à l'appareil.</li>
+<li><strong>Un projet d'enfants à court terme</strong> : beaucoup de couples choisissent un peu plus grand pour ne pas racheter dans quelques années.</li>
+</ul>
+<p>Regardez la capacité utile indiquée par le fabricant (en kilos de pâte ou en nombre de blancs) plutôt que le seul volume du bol.</p>
+<p><a href="{AMZ:robot patissier bol 5 litres}" rel="sponsored nofollow noopener" target="_blank">Voir les robots pâtissiers avec bol de 5 litres</a></p>
+<h2>Puissance et mouvement : ce qui fait vraiment la différence</h2>
+<p>Les watts affichés ne disent pas tout. Un moteur bien conçu avec un mouvement planétaire (le fouet tourne sur lui-même tout en faisant le tour du bol) mélange de façon homogène sans qu'on ait à racler les bords. Pour une pâte à pain ou à brioche, l'important est que le robot ne chauffe pas et ne « saute » pas sur le plan de travail. Lisez les fiches des fabricants, et privilégiez les marques qui vendent leurs pièces détachées : c'est un appareil que l'on garde longtemps.</p>
+<h2>Les accessoires à ajouter à la liste</h2>
+<p>La plupart des robots sont livrés avec trois outils : le fouet, le crochet pétrisseur et le batteur plat. D'autres accessoires sont vendus à part, et ils font d'excellents petits cadeaux pour les invités qui veulent participer sans financer le robot :</p>
+<ul>
+<li>un deuxième bol, pratique pour enchaîner deux préparations ;</li>
+<li>un hachoir à viande ou un laminoir à pâtes fraîches ;</li>
+<li>un blender ou un bloc multifonction qui se fixe sur le robot ;</li>
+<li>un batteur à bord flexible qui racle les parois.</li>
+</ul>
+<p>Vérifiez que l'accessoire est compatible avec la marque et la gamme exactes de votre robot avant de l'ajouter.</p>
+<p><a href="{AMZ:accessoire robot patissier laminoir pates}" rel="sponsored nofollow noopener" target="_blank">Voir les accessoires pour robot pâtissier</a></p>
+<h2>Budget : petit, moyen ou haut de gamme</h2>
+<table><thead><tr><th>Gamme</th><th>Pour qui</th><th>Comment l'offrir</th></tr></thead><tbody>
+<tr><td>Entrée de gamme</td><td>Pâtisserie occasionnelle, petite cuisine</td><td>Un ou deux invités proches</td></tr>
+<tr><td>Milieu de gamme</td><td>Usage régulier, pain de temps en temps</td><td>Une petite participation de plusieurs invités</td></tr>
+<tr><td>Haut de gamme</td><td>Passionnés de pâtisserie, pain chaque semaine</td><td>Cadeau de groupe, famille ou témoins</td></tr>
+</tbody></table>
+<p>Nous ne donnons pas de prix : ils varient beaucoup selon les promotions. Comparez au moment de créer la liste, et mettez à jour si un modèle disparaît. Pour comparer des modèles précis, voyez notre sélection des <a href="{R}meilleur-robot-patissier/">meilleurs robots pâtissiers</a>.</p>
+<p><a href="{AMZ:robot patissier}" rel="sponsored nofollow noopener" target="_blank">Voir tous les robots pâtissiers</a></p>
+<h2>Le faire offrir à plusieurs, sans gêne</h2>
+<p>Un robot pâtissier est rarement offert par une seule personne. Trois façons de faire :</p>
+<ul>
+<li><strong>La participation libre</strong> : sur beaucoup de listes en ligne, les invités peuvent contribuer au montant qu'ils veulent sur un cadeau. C'est la solution la plus simple pour un gros article.</li>
+<li><strong>Le cadeau d'un groupe identifié</strong> : les témoins, les collègues ou un côté de la famille s'organisent entre eux. Un message clair dans la liste (« idéal pour un cadeau à plusieurs ») les aide.</li>
+<li><strong>La cagnotte</strong> : si votre liste ne permet pas les contributions, une cagnotte dédiée au robot fonctionne aussi. Notre comparatif <a href="{R}liste-de-mariage-ou-cagnotte/">liste de mariage ou cagnotte</a> vous aide à choisir.</li>
+</ul>
+<p>Dans tous les cas, ajoutez aussi des cadeaux plus modestes à votre liste, comme les accessoires ou des ustensiles de pâtisserie, pour que chacun trouve un cadeau à sa mesure. Notre <a href="{R}checklist/">checklist de liste de mariage</a> vous donne les essentiels pièce par pièce.</p>
+<h2>Les erreurs fréquentes</h2>
+<ul>
+<li>Choisir le plus gros modèle sans place pour le laisser sorti.</li>
+<li>Ajouter un robot sans accessoire alors que vous rêvez de pâtes fraîches.</li>
+<li>Mettre un seul gros cadeau sur la liste et peu d'options abordables.</li>
+<li>Oublier de vérifier la hauteur sous les placards.</li>
+</ul>
+<p>Chez Ma liste mariage, nous conseillons de garder le robot pâtissier pour les couples qui cuisinent déjà souvent : c'est un cadeau qui récompense une habitude, pas qui la crée. Pour le reste de la cuisine, voyez aussi <a href="{R}comment-choisir-batterie-de-casseroles/">comment choisir sa batterie de casseroles</a>.</p>
+""",
+  faq=[("Quelle taille de bol pour un robot pâtissier de couple ?",
+        "Pour un couple qui fait des gâteaux et des desserts pour quatre à six personnes, un bol moyen suffit. Si vous faites du pain chaque semaine ou recevez souvent, choisissez plus grand et un moteur robuste."),
+       ("Peut-on faire offrir un robot pâtissier à plusieurs ?",
+        "Oui, c'est même le cas le plus courant. Choisissez une liste qui permet des participations libres, ou proposez-le comme cadeau de groupe aux témoins ou à la famille."),
+       ("Faut-il ajouter les accessoires sur la liste ?",
+        "Oui, si vous comptez vous en servir. Ils font de bons petits cadeaux pour les invités qui ne veulent pas financer le robot, à condition d'être compatibles avec votre modèle."),
+       ("Robot pâtissier ou robot multifonction ?",
+        "Le robot pâtissier excelle pour pétrir, fouetter et mélanger. Un robot multifonction découpe, râpe et parfois cuit. Choisissez selon ce que vous cuisinez le plus souvent.")],
+  short="Robot pâtissier liste de mariage")
