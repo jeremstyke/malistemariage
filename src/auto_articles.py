@@ -3279,7 +3279,7 @@ AUTO_META['quel-robot-patissier-pour-une-liste-de-mariage/'] = ('🧁', 'miel')
 g("quel-robot-patissier-pour-une-liste-de-mariage/",
   "Quel robot pâtissier mettre sur sa liste de mariage ?",
   "Quel robot pâtissier choisir pour sa liste de mariage, et comment le faire offrir à plusieurs ?",
-  "Robot pâtissier sur une liste de mariage : quels critères regarder (bol, puissance, accessoires, encombrement), à quel budget, et comment l'organiser en cadeau de groupe.",
+  "Robot pâtissier sur une liste de mariage : les critères à regarder (bol, puissance, accessoires), le bon budget et comment en faire un cadeau de groupe.",
   """
 <p><strong>En bref</strong> : un robot pâtissier est l'un des cadeaux les plus demandés sur les listes de mariage, parce qu'il dure des années et que peu de couples l'achètent pour eux-mêmes. Avant de l'ajouter, vérifiez trois choses : la place sur votre plan de travail, la taille du bol selon le nombre de personnes pour qui vous cuisinez, et les accessoires dont vous aurez vraiment besoin. Comme c'est un gros cadeau, prévoyez qu'il soit offert à plusieurs.</p>
 <p>Le robot pâtissier fait rêver sur la liste, puis finit parfois dans un placard faute de place ou parce qu'il ne correspond pas à la façon de cuisiner du couple. Bien choisi, au contraire, il sert chaque semaine : pâte à pain, brioche, blancs en neige, purée, pâte à pizza. Voici comment choisir le bon modèle pour votre liste, et comment le faire financer par vos invités sans gêne.</p>
