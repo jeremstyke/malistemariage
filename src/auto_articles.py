@@ -3349,3 +3349,58 @@ g("quel-robot-patissier-pour-une-liste-de-mariage/",
        ("Robot pâtissier ou robot multifonction ?",
         "Le robot pâtissier excelle pour pétrir, fouetter et mélanger. Un robot multifonction découpe, râpe et parfois cuit. Choisissez selon ce que vous cuisinez le plus souvent.")],
   short="Robot pâtissier liste de mariage")
+
+AUTO_META['service-de-vaisselle-liste-de-mariage/'] = ('🍽️', 'ciel')
+g("service-de-vaisselle-liste-de-mariage/",
+  "Service de vaisselle liste de mariage : couverts et matière",
+  "Service de vaisselle pour une liste de mariage : combien de couverts et quelle matière",
+  "Combien de couverts pour sa liste de mariage, porcelaine, grès ou faïence, pièces à prévoir, entretien : bien choisir son service de vaisselle.",
+  """
+<p>Le service de vaisselle est l'un des cadeaux les plus classiques d'une liste de mariage, et l'un des plus utiles : vous vous en servirez à chaque repas pendant des années. Encore faut-il choisir le bon nombre de couverts, la bonne matière et un modèle que vos invités pourront compléter plus tard. Voici comment vous y prendre.</p>
+{CTA}
+<h2>Combien de couverts mettre sur sa liste de mariage ?</h2>
+<p>On parle de « couverts » pour le nombre de personnes servies : un service de 6 couverts contient en général 6 assiettes plates, 6 assiettes creuses et 6 assiettes à dessert. Le bon nombre dépend surtout de la façon dont vous recevez.</p>
+<table><thead><tr><th>Votre situation</th><th>Nombre conseillé</th><th>Pourquoi</th></tr></thead><tbody>
+<tr><td>Petit appartement, peu d'invités</td><td>6 couverts</td><td>Assez pour le quotidien et un dîner à quatre, sans encombrer les placards</td></tr>
+<tr><td>Vous recevez de temps en temps</td><td>8 couverts</td><td>Le bon compromis pour les dîners entre amis</td></tr>
+<tr><td>Grande famille, repas de fêtes chez vous</td><td>12 couverts</td><td>Pour les tablées de Noël et les anniversaires</td></tr>
+</tbody></table>
+<p>Pensez aussi à la casse : sur plusieurs années, quelques assiettes finissent toujours par se fêler. Prendre deux couverts de plus que nécessaire vous évite de vous retrouver avec un service incomplet.</p>
+<h2>Porcelaine, grès ou faïence : quelle matière choisir ?</h2>
+<p>Les trois matières se ressemblent en magasin, mais elles ne vieillissent pas de la même façon.</p>
+<table><thead><tr><th>Matière</th><th>Points forts</th><th>Points faibles</th><th>Pour qui ?</th></tr></thead><tbody>
+<tr><td>Porcelaine</td><td>Fine, légère, peu poreuse, résiste bien au lave-vaisselle</td><td>Plus chère, aspect plus classique</td><td>Les couples qui veulent un service qui dure et passe partout</td></tr>
+<tr><td>Grès</td><td>Épais, solide, aspect artisanal et chaleureux</td><td>Lourd, prend plus de place, émail parfois plus fragile aux chocs</td><td>Les amateurs de tables rustiques ou de style bohème</td></tr>
+<tr><td>Faïence</td><td>Souvent la moins chère, beaucoup de motifs colorés</td><td>Plus poreuse et plus fragile, s'ébrèche plus facilement</td><td>Un service décoratif ou d'appoint</td></tr>
+</tbody></table>
+<p>Pour un premier service de mariage, la <a href="{AMZ:service vaisselle porcelaine blanche}" rel="sponsored nofollow noopener" target="_blank">porcelaine blanche</a> reste le choix le plus sûr : elle va avec toutes les nappes, toutes les déco et se dépareille rarement. Si vous aimez les tables plus chaleureuses, un <a href="{AMZ:service vaisselle gres}" rel="sponsored nofollow noopener" target="_blank">service en grès</a> fait aussi un très beau cadeau.</p>
+<h2>Quelles pièces prévoir dans le service ?</h2>
+<ul>
+<li><strong>Les indispensables</strong> : assiettes plates, assiettes creuses et assiettes à dessert. C'est la base d'un service complet.</li>
+<li><strong>Les bols</strong> : de plus en plus de couples remplacent une partie des assiettes creuses par des bols, plus pratiques pour les salades, les soupes et le petit déjeuner.</li>
+<li><strong>Les plats de service</strong> : un grand plat ovale, un saladier et un plat à gratin assorti donnent une table harmonieuse quand vous recevez.</li>
+<li><strong>Les tasses et sous-tasses</strong> : utiles si vous servez souvent le café ou le thé à vos invités.</li>
+</ul>
+<p>Sur votre liste, vous pouvez proposer le service complet en un seul cadeau à plusieurs, ou chaque pièce séparément pour que les invités choisissent selon leur budget. La deuxième solution permet à chacun de participer, même avec un petit budget.</p>
+<h2>Choisir un modèle qui durera</h2>
+<p>Un service de mariage se garde longtemps. Trois réflexes évitent les regrets :</p>
+<ul>
+<li><strong>Un modèle suivi par la marque</strong> : si une collection reste au catalogue plusieurs années, vous pourrez racheter une assiette cassée. Les séries limitées sont plus risquées.</li>
+<li><strong>Un style sobre</strong> : un blanc ou une couleur unie se démode moins qu'un motif très à la mode. Les motifs peuvent venir des serviettes et des nappes.</li>
+<li><strong>Le passage au lave-vaisselle et au micro-ondes</strong> : vérifiez-le sur la fiche. Les filets dorés ou argentés, par exemple, ne passent généralement pas au micro-ondes.</li>
+</ul>
+<h2>Entretenir son service de vaisselle</h2>
+<p>La porcelaine se lave sans souci au lave-vaisselle. Pour le grès et la faïence, suivez les conseils du fabricant : un programme doux limite les chocs et préserve l'émail. Évitez les écarts de température brusques, comme passer un plat très chaud sous l'eau froide, qui peuvent faire fêler les pièces. Rangez les assiettes empilées par taille et glissez une feuille de papier ou un feutre entre les pièces à décor fragile.</p>
+<h2>Le service de vaisselle dans votre liste</h2>
+<p>Mettez le service avec les autres essentiels de la cuisine, comme une <a href="{R}comment-choisir-batterie-de-casseroles/">batterie de casseroles</a> ou une <a href="{R}meilleure-cocotte-en-fonte/">cocotte en fonte</a>, pour que vos invités trouvent facilement des cadeaux qui vont ensemble. Si vous hésitez encore sur l'endroit où créer votre liste, notre comparatif <a href="{R}ou-faire-sa-liste-de-mariage/">où faire sa liste de mariage</a> vous aide à choisir, et notre <a href="{R}checklist/">checklist de liste de mariage</a> reprend tous les essentiels pièce par pièce.</p>
+<p>Notre conseil : choisissez un service de 8 couverts en porcelaine blanche, dans une collection suivie, et ajoutez quelques plats de service assortis. C'est un cadeau que vous utiliserez tous les jours et que vous sortirez avec fierté pour les grandes occasions.</p>
+""",
+  faq=[("Combien de couverts mettre sur une liste de mariage ?",
+        "Six couverts suffisent pour un petit appartement, huit pour les couples qui reçoivent de temps en temps, douze pour les grandes familles qui accueillent les repas de fêtes."),
+       ("Porcelaine ou grès pour un service de mariage ?",
+        "La porcelaine est plus fine, plus légère et peu poreuse : c'est le choix le plus polyvalent. Le grès est plus épais et plus rustique, idéal si vous aimez les tables chaleureuses."),
+       ("Faut-il mettre tout le service ou les pièces séparées sur la liste ?",
+        "Les pièces séparées permettent à chaque invité de participer selon son budget. Le service complet en un seul cadeau convient mieux à un cadeau groupé des témoins ou de la famille."),
+       ("Comment remplacer une assiette cassée plus tard ?",
+        "Choisissez une collection que la marque garde au catalogue plusieurs années : vous pourrez racheter la pièce manquante. Les séries limitées sont plus difficiles à compléter.")],
+  short="Service de vaisselle liste de mariage")

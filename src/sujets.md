@@ -5,7 +5,7 @@
 - [x] quel-robot-patissier-pour-une-liste-de-mariage/ | robot pâtissier liste de mariage | critères de choix, cadeau de groupe
 - [ ] liste-de-mariage-electromenager/ | électroménager liste de mariage | indispensables et gros cadeaux
 - [ ] liste-de-mariage-cuisine/ | équiper sa cuisine liste de mariage | ustensiles essentiels pièce par pièce
-- [ ] service-de-vaisselle-liste-de-mariage/ | service de vaisselle liste de mariage | combien de couverts, matières, entretien
+- [x] service-de-vaisselle-liste-de-mariage/ (13 déc 2026) | service de vaisselle liste de mariage | combien de couverts, matières, entretien
 - [ ] comment-choisir-service-de-table/ | comment choisir son service de table | porcelaine, grès, nombre de pièces, entretien
 - [ ] linge-de-maison-liste-de-mariage/ | linge de maison liste de mariage | quantités, matières, tailles
 - [ ] cadeau-anniversaire-de-mariage/ | cadeau anniversaire de mariage | idées par année
