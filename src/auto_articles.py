@@ -3339,6 +3339,7 @@ g("quel-robot-patissier-pour-une-liste-de-mariage/",
 <li>Oublier de vérifier la hauteur sous les placards.</li>
 </ul>
 <p>Chez Ma liste mariage, nous conseillons de garder le robot pâtissier pour les couples qui cuisinent déjà souvent : c'est un cadeau qui récompense une habitude, pas qui la crée. Pour le reste de la cuisine, voyez aussi <a href="{R}comment-choisir-batterie-de-casseroles/">comment choisir sa batterie de casseroles</a>.</p>
+<p>Pour compléter le robot par d'autres appareils, voyez notre sélection d'<a href="{R}liste-de-mariage-electromenager/">électroménager pour une liste de mariage</a>.</p>
 """,
   faq=[("Quelle taille de bol pour un robot pâtissier de couple ?",
         "Pour un couple qui fait des gâteaux et des desserts pour quatre à six personnes, un bol moyen suffit. Si vous faites du pain chaque semaine ou recevez souvent, choisissez plus grand et un moteur robuste."),
@@ -3404,3 +3405,60 @@ g("service-de-vaisselle-liste-de-mariage/",
        ("Comment remplacer une assiette cassée plus tard ?",
         "Choisissez une collection que la marque garde au catalogue plusieurs années : vous pourrez racheter la pièce manquante. Les séries limitées sont plus difficiles à compléter.")],
   short="Service de vaisselle liste de mariage")
+
+AUTO_META['liste-de-mariage-electromenager/'] = ('🔌', 'ciel')
+g("liste-de-mariage-electromenager/",
+  "Électroménager liste de mariage : indispensables et gros cadeaux",
+  "Électroménager pour une liste de mariage : les indispensables et les gros cadeaux",
+  "Quel électroménager mettre sur sa liste de mariage : petits appareils utiles au quotidien, gros cadeaux à offrir à plusieurs, et les pièges à éviter.",
+  """
+<p><strong>En bref</strong> : sur une liste de mariage, l'électroménager se divise en deux. D'un côté, les petits appareils du quotidien (bouilloire, mixeur, grille-pain) que chaque invité peut offrir seul. De l'autre, les gros cadeaux (robot pâtissier, aspirateur robot, machine à café avec broyeur) que les invités s'offrent à plusieurs. Le bon équilibre : quelques gros cadeaux qui font rêver, et beaucoup de petits prix pour que tout le monde trouve sa place.</p>
+<p>L'électroménager est souvent ce qui part en premier sur une liste de mariage, parce que c'est utile et que les invités savent que vous vous en servirez. Chez Ma liste mariage, nous vous aidons à construire une liste qui vous équipe vraiment, sans appareils en double ni gadgets qui finissent au placard.</p>
+{CTA}
+<h2>Le tableau pour construire votre liste</h2>
+<table>
+<thead><tr><th>Catégorie</th><th>Exemples</th><th>Qui l'offre souvent</th></tr></thead>
+<tbody>
+<tr><td>Petits appareils du quotidien</td><td>Bouilloire, grille-pain, mixeur plongeant, presse-agrumes</td><td>Un invité seul</td></tr>
+<tr><td>Appareils de cuisine</td><td>Blender, robot multifonction, friteuse sans huile, cuiseur vapeur</td><td>Un invité ou un couple</td></tr>
+<tr><td>Café et petit-déjeuner</td><td>Machine à café, moulin, mousseur à lait</td><td>Un couple ou un petit groupe</td></tr>
+<tr><td>Gros cadeaux de cuisine</td><td>Robot pâtissier, machine à café avec broyeur</td><td>Plusieurs invités, témoins, famille</td></tr>
+<tr><td>Entretien de la maison</td><td>Aspirateur balai, aspirateur robot, nettoyeur vapeur</td><td>Plusieurs invités</td></tr>
+</tbody>
+</table>
+<h2>Les petits appareils indispensables</h2>
+<p>Ce sont les cadeaux les plus faciles à offrir, et ceux que vos invités aux budgets modestes chercheront en premier. Si vous vivez déjà ensemble, regardez ce qui est usé ou que vous avez récupéré à vos débuts : une vieille bouilloire entartrée ou un grille-pain qui brûle d'un côté méritent leur place sur la liste.</p>
+<ul>
+<li><strong>Bouilloire</strong>, idéalement avec réglage de température si vous buvez du thé.</li>
+<li><strong>Grille-pain</strong> à fentes larges pour le pain de campagne.</li>
+<li><strong>Mixeur plongeant</strong> : soupes, sauces, purées, il sert toute l'année.</li>
+<li><strong>Balance de cuisine</strong> : peu chère, très utile si vous pâtissez.</li>
+</ul>
+<p><a href="{AMZ:bouilloire temperature reglable}" rel="sponsored nofollow noopener" target="_blank">Voir les bouilloires à température réglable</a></p>
+<p><a href="{AMZ:mixeur plongeant inox}" rel="sponsored nofollow noopener" target="_blank">Voir les mixeurs plongeants</a></p>
+<h2>Les gros cadeaux à offrir à plusieurs</h2>
+<p>Un gros appareil est le cadeau idéal pour les témoins, les parents ou un groupe d'amis. Sur la plupart des listes en ligne, les invités peuvent participer à hauteur de ce qu'ils veulent : c'est ce qui rend ces cadeaux possibles.</p>
+<h3>Le robot pâtissier</h3>
+<p>C'est le grand classique des listes de mariage. Avant de le mettre sur la vôtre, demandez-vous honnêtement si vous pâtissez souvent : c'est un appareil lourd et encombrant, qui doit avoir sa place sur le plan de travail pour servir vraiment. Notre guide <a href="{R}quel-robot-patissier-pour-une-liste-de-mariage/">quel robot pâtissier pour une liste de mariage</a> vous aide à choisir la taille du bol et la puissance.</p>
+<p><a href="{AMZ:robot patissier}" rel="sponsored nofollow noopener" target="_blank">Voir les robots pâtissiers</a></p>
+<h3>La machine à café avec broyeur</h3>
+<p>Pour un couple qui boit du café tous les jours, c'est un cadeau utilisé chaque matin. Les machines à grain coûtent plus cher que les machines à capsules, mais le café revient ensuite moins cher à la tasse. Vérifiez la place disponible et la facilité de nettoyage.</p>
+<p><a href="{AMZ:machine a cafe avec broyeur}" rel="sponsored nofollow noopener" target="_blank">Voir les machines à café avec broyeur</a></p>
+<h3>L'aspirateur robot ou l'aspirateur balai</h3>
+<p>Moins romantique qu'un service de table, mais beaucoup de couples le citent parmi leurs cadeaux préférés. L'aspirateur robot convient bien aux logements de plain-pied et aux propriétaires d'animaux ; l'aspirateur balai sans fil est plus polyvalent. Voyez notre comparatif des <a href="{R}meilleur-aspirateur-robot/">meilleurs aspirateurs robots</a>.</p>
+<p><a href="{AMZ:aspirateur balai sans fil}" rel="sponsored nofollow noopener" target="_blank">Voir les aspirateurs balais sans fil</a></p>
+<h2>Les pièges à éviter</h2>
+<ul>
+<li><strong>Les doublons</strong> : si vous avez déjà un blender qui marche, ne le remettez pas. Faites l'inventaire de votre cuisine avant de créer la liste.</li>
+<li><strong>Les appareils trop spécialisés</strong> : gaufrier, machine à pain, appareil à raclette... Ils font plaisir le premier mois, puis prennent de la place. Gardez-les seulement si vous êtes sûrs de vous en servir.</li>
+<li><strong>Le manque de place</strong> : mesurez votre plan de travail et vos placards. Un petit appartement ne supporte pas dix appareils.</li>
+<li><strong>Des références floues</strong> : indiquez le modèle exact, la couleur et la capacité, pour éviter qu'un invité achète la mauvaise version.</li>
+</ul>
+<h2>Garantie et retours</h2>
+<p>En France, un appareil neuf acheté auprès d'un vendeur professionnel bénéficie de la garantie légale de conformité de 2 ans. Gardez les preuves d'achat que vous transmettent les invités ou la plateforme de votre liste, et vérifiez les conditions de retour si un appareil arrive en double. Pour comparer les plateformes de liste, consultez notre guide <a href="{R}que-mettre-dans-une-liste-de-mariage/">que mettre dans une liste de mariage</a> et cochez vos choix dans notre <a href="{R}checklist/">checklist</a>.</p>
+""",
+  faq=[("Quel électroménager mettre sur une liste de mariage ?", "Un mélange de petits appareils du quotidien (bouilloire, grille-pain, mixeur plongeant) que chaque invité peut offrir seul, et de quelques gros cadeaux à offrir à plusieurs, comme un robot pâtissier, une machine à café avec broyeur ou un aspirateur."),
+       ("Est-ce mal vu de mettre un aspirateur sur sa liste de mariage ?", "Non. Beaucoup de couples l'ajoutent, et c'est un cadeau utile au quotidien. Proposez-le en participation pour que plusieurs invités puissent l'offrir ensemble."),
+       ("Combien d'appareils mettre sur sa liste ?", "Il n'y a pas de règle, mais une liste équilibrée propose surtout des petits prix et quelques gros cadeaux. Partez de ce qui vous manque vraiment et de la place disponible chez vous."),
+       ("Que faire si on reçoit deux fois le même appareil ?", "Les listes en ligne évitent la plupart des doublons. Si cela arrive, regardez les conditions de retour du vendeur ou de la plateforme, et gardez les preuves d'achat.")],
+  short="Électroménager liste de mariage")
