@@ -3462,3 +3462,65 @@ g("liste-de-mariage-electromenager/",
        ("Combien d'appareils mettre sur sa liste ?", "Il n'y a pas de règle, mais une liste équilibrée propose surtout des petits prix et quelques gros cadeaux. Partez de ce qui vous manque vraiment et de la place disponible chez vous."),
        ("Que faire si on reçoit deux fois le même appareil ?", "Les listes en ligne évitent la plupart des doublons. Si cela arrive, regardez les conditions de retour du vendeur ou de la plateforme, et gardez les preuves d'achat.")],
   short="Électroménager liste de mariage")
+
+AUTO_META['liste-de-mariage-cuisine/'] = ('🍳', 'sable')
+g("liste-de-mariage-cuisine/",
+  "Équiper sa cuisine avec sa liste de mariage : l'essentiel",
+  "Équiper sa cuisine avec sa liste de mariage : les ustensiles essentiels",
+  "Quels ustensiles de cuisine mettre sur sa liste de mariage : cuisson, préparation, couteaux, rangement, avec les essentiels, les petits prix et les gros cadeaux.",
+  """
+<p><strong>En bref</strong> : une cuisine bien équipée repose sur une dizaine de familles d'objets : de bonnes poêles et casseroles, une cocotte, trois couteaux, des planches, des ustensiles de préparation, des plats pour le four, des boîtes de conservation et quelques accessoires de pâtisserie. Sur une liste de mariage, ces objets ont un gros avantage : il y en a à tous les prix, du fouet à 10 € à la cocotte en fonte offerte à plusieurs.</p>
+<p>La cuisine est la pièce que l'on équipe le plus souvent avec sa liste de mariage, et c'est logique : on s'en sert tous les jours, et un bon ustensile dure des années. Chez Ma liste mariage, nous vous proposons de la passer en revue zone par zone, pour ne rien oublier et ne rien mettre en double.</p>
+{CTA}
+<h2>Le tableau pour faire le tour de votre cuisine</h2>
+<table>
+<thead><tr><th>Zone</th><th>Les essentiels</th><th>Budget pour un invité</th></tr></thead>
+<tbody>
+<tr><td>Cuisson</td><td>Poêles, casseroles, sauteuse, cocotte</td><td>Petit à gros cadeau</td></tr>
+<tr><td>Couteaux et découpe</td><td>Couteau de chef, d'office, à pain, planches</td><td>Moyen</td></tr>
+<tr><td>Préparation</td><td>Saladiers, fouet, spatules, verre doseur, balance</td><td>Petit prix</td></tr>
+<tr><td>Four</td><td>Plats à gratin, plaques, moules</td><td>Petit à moyen</td></tr>
+<tr><td>Rangement</td><td>Boîtes en verre, bocaux, porte-épices</td><td>Petit prix</td></tr>
+<tr><td>Petit électroménager</td><td>Mixeur, bouilloire, robot</td><td>Moyen à gros cadeau</td></tr>
+</tbody>
+</table>
+<h2>La cuisson : le cœur de la liste</h2>
+<p>Commencez par ce que vous utilisez tous les jours. Deux poêles (une petite, une grande), deux ou trois casseroles et une sauteuse couvrent presque tout. Regardez d'abord votre plaque de cuisson : tous les matériaux ne vont pas sur l'induction, et l'indication est toujours sur la fiche du produit.</p>
+<p>Une batterie de casseroles à poignée amovible est une bonne idée si vous manquez de place : elle se range empilée et passe du feu au four puis au réfrigérateur. Notre guide <a href="{R}comment-choisir-batterie-de-casseroles/">pour choisir une batterie de casseroles</a> compare les matériaux.</p>
+<p><a href="{AMZ:batterie de cuisine poignee amovible induction}" rel="sponsored nofollow noopener" target="_blank">Voir les batteries de cuisine à poignée amovible</a></p>
+<p>La <strong>cocotte en fonte</strong> est le cadeau classique d'une liste de mariage : elle sert pour les plats mijotés, le pain maison et les rôtis, et elle se garde toute une vie. Comme elle coûte cher, proposez-la en participation. Voir notre guide <a href="{R}comment-choisir-cocotte-en-fonte/">pour bien choisir sa cocotte en fonte</a>.</p>
+<h2>Les couteaux : trois suffisent</h2>
+<p>Inutile de mettre un bloc de quinze couteaux. Un <strong>couteau de chef</strong> pour tout émincer, un <strong>couteau d'office</strong> pour les petits légumes et un <strong>couteau à pain</strong> font presque tout le travail. Ajoutez un aiguiseur et deux planches à découper, une pour les légumes et une pour la viande et le poisson.</p>
+<p><a href="{AMZ:couteau de chef}" rel="sponsored nofollow noopener" target="_blank">Voir les couteaux de chef</a></p>
+<p>Notre guide <a href="{R}comment-choisir-couteaux-de-cuisine/">pour choisir ses couteaux de cuisine</a> explique les aciers et les formes de lame.</p>
+<h2>La préparation : les petits prix qui servent tous les jours</h2>
+<p>C'est la partie de la liste que les invités adorent, parce qu'elle permet d'offrir quelque chose d'utile à petit prix :</p>
+<ul>
+<li>un jeu de saladiers qui s'emboîtent ;</li>
+<li>un fouet, des spatules en silicone, une louche et une écumoire ;</li>
+<li>une balance de cuisine électronique et un verre doseur ;</li>
+<li>une passoire, un égouttoir à salade, une râpe et un éplucheur ;</li>
+<li>un ouvre-boîte, un tire-bouchon et un presse-ail.</li>
+</ul>
+<p><a href="{AMZ:balance de cuisine electronique}" rel="sponsored nofollow noopener" target="_blank">Voir les balances de cuisine</a></p>
+<h2>Le four et la pâtisserie</h2>
+<p>Deux plats à gratin de tailles différentes, une plaque à pâtisserie, un moule à cake et un moule à tarte suffisent pour commencer. Si l'un de vous aime faire des gâteaux, ajoutez un moule à charnière, un rouleau à pâtisserie et une poche à douille. Le robot pâtissier, lui, se met en gros cadeau à plusieurs : voyez <a href="{R}quel-robot-patissier-pour-une-liste-de-mariage/">quel robot pâtissier choisir pour une liste de mariage</a>.</p>
+<p><a href="{AMZ:plat a gratin ceramique lot}" rel="sponsored nofollow noopener" target="_blank">Voir les plats à gratin</a></p>
+<h2>Le rangement : la cuisine qui reste en ordre</h2>
+<p>Des boîtes de conservation en verre avec couvercle (elles passent au four, au micro-ondes et au lave-vaisselle selon le modèle), quelques bocaux pour les pâtes et le riz, et un porte-épices. Ce sont des cadeaux qu'on oublie, et qui changent pourtant le quotidien.</p>
+<p><a href="{AMZ:boites de conservation verre lot}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes de conservation en verre</a></p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Les ustensiles « gadgets »</strong> à usage unique (coupe-avocat, machine à barbe à papa) : ils prennent de la place et servent peu.</li>
+<li><strong>Oublier votre plaque</strong> : une poêle magnifique qui ne marche pas sur l'induction finira dans un placard.</li>
+<li><strong>Mettre en double</strong> ce que vous avez déjà : faites l'inventaire de vos tiroirs avant d'ouvrir la liste.</li>
+<li><strong>Uniquement des gros prix</strong> : gardez beaucoup d'objets entre 10 et 40 € pour que chaque invité trouve sa place.</li>
+</ul>
+<h2>Petits prix ou gros cadeaux : le bon équilibre</h2>
+<p>Une bonne liste de cuisine mélange les deux : une ou deux pièces maîtresses à offrir à plusieurs (cocotte, robot, batterie complète) et beaucoup d'objets à petit prix. Pour l'électroménager, voyez notre page <a href="{R}liste-de-mariage-electromenager/">électroménager pour une liste de mariage</a>, et pour la vaisselle, notre guide du <a href="{R}service-de-vaisselle-liste-de-mariage/">service de vaisselle</a>.</p>
+""",
+  faq=[("Quels ustensiles de cuisine mettre sur une liste de mariage ?", "Des poêles et casseroles adaptées à votre plaque, une cocotte, trois bons couteaux, des planches, des ustensiles de préparation, des plats pour le four et des boîtes de conservation."),
+       ("Faut-il mettre une cocotte en fonte sur sa liste de mariage ?", "Oui, c'est un cadeau classique qui dure toute une vie. Comme elle coûte cher, proposez-la en participation pour que plusieurs invités l'offrent ensemble."),
+       ("Comment éviter les doublons d'ustensiles ?", "Faites l'inventaire de votre cuisine avant de créer la liste, et utilisez une liste en ligne qui retire les objets déjà offerts."),
+       ("Combien d'objets de cuisine mettre sur la liste ?", "Il n'y a pas de règle. Partez de ce qui vous manque vraiment, et gardez beaucoup de petits prix pour que chaque invité trouve un cadeau à son budget.")],
+  short="Équiper sa cuisine")

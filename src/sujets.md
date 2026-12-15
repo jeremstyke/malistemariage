@@ -4,7 +4,7 @@
 - [x] cadeau-couple-qui-s-installe/ | cadeau pour un couple qui s'installe | premier logement, idées utiles par pièce et par budget
 - [x] quel-robot-patissier-pour-une-liste-de-mariage/ | robot pâtissier liste de mariage | critères de choix, cadeau de groupe
 - [x] liste-de-mariage-electromenager/ | électroménager liste de mariage | indispensables et gros cadeaux
-- [ ] liste-de-mariage-cuisine/ | équiper sa cuisine liste de mariage | ustensiles essentiels pièce par pièce
+- [x] (15 déc 2026) liste-de-mariage-cuisine/ | équiper sa cuisine liste de mariage | ustensiles essentiels pièce par pièce
 - [x] service-de-vaisselle-liste-de-mariage/ (13 déc 2026) | service de vaisselle liste de mariage | combien de couverts, matières, entretien
 - [ ] comment-choisir-service-de-table/ | comment choisir son service de table | porcelaine, grès, nombre de pièces, entretien
 - [ ] linge-de-maison-liste-de-mariage/ | linge de maison liste de mariage | quantités, matières, tailles
