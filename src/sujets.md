@@ -7,7 +7,7 @@
 - [x] (15 déc 2026) liste-de-mariage-cuisine/ | équiper sa cuisine liste de mariage | ustensiles essentiels pièce par pièce
 - [x] service-de-vaisselle-liste-de-mariage/ (13 déc 2026) | service de vaisselle liste de mariage | combien de couverts, matières, entretien
 - [ ] comment-choisir-service-de-table/ | comment choisir son service de table | porcelaine, grès, nombre de pièces, entretien
-- [ ] linge-de-maison-liste-de-mariage/ | linge de maison liste de mariage | quantités, matières, tailles
+- [x] linge-de-maison-liste-de-mariage/ | linge de maison liste de mariage | quantités, matières, tailles
 - [ ] cadeau-anniversaire-de-mariage/ | cadeau anniversaire de mariage | idées par année
 - [ ] cadeau-de-mariage-personnalise/ | cadeau de mariage personnalisé | idées gravées, délais
 - [ ] cadeau-mariage-dematerialise/ | cadeau de mariage dématérialisé | cadeaux sans objet à envoyer (participation à la liste, expérience, voyage, abonnement livres audio {AUDIBLE}), comment l'offrir joliment (carte, enveloppe), relie cadeau-de-mariage-derniere-minute/

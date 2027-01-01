@@ -3524,3 +3524,66 @@ g("liste-de-mariage-cuisine/",
        ("Comment éviter les doublons d'ustensiles ?", "Faites l'inventaire de votre cuisine avant de créer la liste, et utilisez une liste en ligne qui retire les objets déjà offerts."),
        ("Combien d'objets de cuisine mettre sur la liste ?", "Il n'y a pas de règle. Partez de ce qui vous manque vraiment, et gardez beaucoup de petits prix pour que chaque invité trouve un cadeau à son budget.")],
   short="Équiper sa cuisine")
+
+AUTO_META['linge-de-maison-liste-de-mariage/'] = ('🛏️', 'lilas')
+g("linge-de-maison-liste-de-mariage/",
+  "Linge de maison sur une liste de mariage : quoi mettre et combien",
+  "Linge de maison sur une liste de mariage : quoi mettre et en quelle quantité",
+  "Linge de maison sur une liste de mariage : draps, housses de couette, serviettes, linge de table. Quantités, matières, tailles à vérifier et erreurs à éviter.",
+  """<p>Le linge de maison est l'un des cadeaux les plus utiles d'une liste de mariage : draps, serviettes de bain, nappes et torchons servent tous les jours, s'usent vite et coûtent cher à renouveler d'un coup. C'est aussi une catégorie parfaite pour les petits budgets, puisque chaque invité peut offrir une pièce. Voici quoi mettre, en quelle quantité, et comment éviter les mauvaises surprises de taille ou de matière.</p>
+{CTA}
+<h2>Le linge de lit : commencez par mesurer</h2>
+<p>Avant d'ajouter une seule housse de couette, mesurez votre matelas (largeur, longueur et épaisseur) et votre couette. C'est l'erreur la plus courante : un drap-housse trop peu profond qui se défait la nuit, ou une housse trop petite pour la couette. Notez ces mesures dans le descriptif de votre liste pour que vos invités choisissent la bonne taille.</p>
+<p>Un repère simple : prévoyez <strong>deux parures par lit</strong>, une sur le lit et une au lavage. Ajoutez une troisième si vous lavez souvent ou si vous aimez changer de couleur selon la saison. Pour la chambre d'amis, une parure suffit.</p>
+<ul>
+<li>housse de couette et taies d'oreiller assorties (une parure complète) ;</li>
+<li>drap-housse à la bonne profondeur de bonnet ;</li>
+<li>protège-matelas, souvent oublié alors qu'il prolonge la vie du matelas ;</li>
+<li>un plaid ou un jeté de lit, si vous aimez.</li>
+</ul>
+<p><a href="{AMZ:parure de lit coton housse de couette}" rel="sponsored nofollow noopener" target="_blank">Voir les parures de lit en coton</a></p>
+<h2>Quelle matière choisir ?</h2>
+<p>Chaque matière a son caractère. Le tableau ci-dessous résume les différences, sans entrer dans des chiffres qui varient d'une marque à l'autre.</p>
+<table>
+<thead><tr><th>Matière</th><th>Au toucher</th><th>Entretien</th><th>Pour qui</th></tr></thead>
+<tbody>
+<tr><td>Coton (percale)</td><td>Frais, net</td><td>Facile</td><td>Ceux qui ont chaud la nuit</td></tr>
+<tr><td>Coton (satin)</td><td>Doux, légèrement brillant</td><td>Facile</td><td>Ceux qui aiment un toucher soyeux</td></tr>
+<tr><td>Lin ou lin lavé</td><td>Naturel, un peu froissé</td><td>Pas besoin de repasser</td><td>Les amateurs de style naturel</td></tr>
+<tr><td>Flanelle</td><td>Chaud, duveteux</td><td>Facile</td><td>L'hiver et les chambres fraîches</td></tr>
+</tbody>
+</table>
+<p>Le lin coûte en général plus cher que le coton : c'est un bon cadeau à proposer en participation. Regardez aussi les labels textiles indiqués sur la fiche produit si la composition compte pour vous.</p>
+<p><a href="{AMZ:parure de lit lin lave}" rel="sponsored nofollow noopener" target="_blank">Voir les parures en lin lavé</a></p>
+<h2>Le linge de bain</h2>
+<p>Comptez, pour chacun de vous, au moins deux serviettes de toilette et deux draps de bain, plus quelques serviettes invités et deux tapis de bain. Choisir une même couleur pour tout le linge de bain permet de compléter plus tard sans casse-tête.</p>
+<p>Le grammage (le poids du tissu au mètre carré, indiqué sur la fiche) donne une idée de l'épaisseur : plus il est élevé, plus la serviette est épaisse et moelleuse, mais plus elle met de temps à sécher. Un peignoir pour chacun est aussi un joli cadeau, facile à offrir par un invité seul.</p>
+<p><a href="{AMZ:lot serviettes de bain coton}" rel="sponsored nofollow noopener" target="_blank">Voir les lots de serviettes de bain</a></p>
+<p><a href="{AMZ:peignoir coton couple}" rel="sponsored nofollow noopener" target="_blank">Voir les peignoirs</a></p>
+<h2>Le linge de table et de cuisine</h2>
+<p>Une nappe pour tous les jours, une nappe plus habillée pour recevoir, et une douzaine de serviettes de table en tissu. Mesurez votre table, et, si elle a des rallonges, sa taille déployée : la nappe doit retomber d'une vingtaine de centimètres de chaque côté pour un joli tombé. Côté cuisine, un lot de torchons et quelques maniques ou gants de four servent tous les jours.</p>
+<p>Le linge de table va très bien avec la vaisselle : voyez notre guide du <a href="{R}service-de-vaisselle-liste-de-mariage/">service de vaisselle pour une liste de mariage</a>.</p>
+<p><a href="{AMZ:nappe coton anti tache}" rel="sponsored nofollow noopener" target="_blank">Voir les nappes</a></p>
+<p><a href="{AMZ:lot torchons coton cuisine}" rel="sponsored nofollow noopener" target="_blank">Voir les lots de torchons</a></p>
+<h2>Récapitulatif des quantités</h2>
+<ul>
+<li><strong>Chambre :</strong> 2 parures et 2 draps-housses par lit, 1 protège-matelas.</li>
+<li><strong>Salle de bain :</strong> 2 serviettes et 2 draps de bain par personne, 2 tapis, quelques serviettes invités.</li>
+<li><strong>Table :</strong> 2 nappes, une douzaine de serviettes en tissu.</li>
+<li><strong>Cuisine :</strong> un lot de torchons, 2 maniques.</li>
+</ul>
+<p>Ce sont des repères, pas des règles : partez de ce que vous avez déjà. Notre <a href="{R}checklist/">checklist de la liste de mariage</a> reprend tout, pièce par pièce.</p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Oublier les dimensions</strong> dans le descriptif de la liste : vos invités ne peuvent pas les deviner.</li>
+<li><strong>Tout prendre blanc</strong> si vous n'aimez pas détacher, ou tout foncé si vous lavez à haute température.</li>
+<li><strong>Mélanger trop de styles</strong> : un linge de bain dépareillé fait vite désordre, restez sur une ou deux couleurs.</li>
+<li><strong>Mettre tout le linge d'un coup</strong> : gardez-en aussi pour plus tard, il s'use et se renouvelle.</li>
+</ul>
+<p>Vous vivez déjà ensemble ? Le linge est justement ce qu'on renouvelle en premier : voyez nos idées pour une <a href="{R}liste-de-mariage-quand-on-vit-deja-ensemble/">liste de mariage quand on vit déjà ensemble</a>.</p>
+""",
+  faq=[("Combien de parures de lit mettre sur une liste de mariage ?", "Deux par lit est un bon repère : une sur le lit et une au lavage. Ajoutez-en une troisième si vous aimez changer selon la saison."),
+       ("Comment indiquer la taille du linge aux invités ?", "Écrivez les dimensions du matelas, de la couette et de la table dans le descriptif de votre liste ou à côté de chaque article."),
+       ("Le linge de maison est-il un bon cadeau de mariage ?", "Oui : il sert tous les jours, s'use et coûte cher à renouveler d'un coup. Chaque invité peut offrir une pièce, quel que soit son budget."),
+       ("Lin ou coton pour des draps de mariage ?", "Le coton est facile à vivre et moins cher, le lin est plus naturel et ne se repasse pas mais coûte souvent plus : proposez-le en participation.")],
+  short="Le linge de maison")

@@ -356,6 +356,8 @@ def build():
     cats = ''.join('<a class="cat-chip t-%s" href="{R}checklist/#cat%d"><span aria-hidden="true">%s</span>%s<small>%d articles</small></a>' % (
         CAT_TINT[i % len(CAT_TINT)], i, e, esc(c), len(it)) for i, (c, e, it) in enumerate(CHECKLIST))
     fh, fs = faq_block(FAQ_HOME)
+    _bys = {x['slug']: x for x in GUIDES}
+    DERNIERS = [_bys[k] for k in reversed(list(AUTO_META)) if k in _bys][:3]
     home = f'''<section class="hero"><span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span><span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✦</span><span class="spark s3" aria-hidden="true">✦</span><div class="wrap hero-in">
 <div class="hero-tx">
 <h1>Votre liste de mariage, prête en 10 minutes</h1>
@@ -378,6 +380,10 @@ def build():
 <li><strong>Remplissez-la</strong><span>avec la <a href="{{R}}checklist/">checklist</a> : pour chaque article, « Voir » vous montre les modèles à ajouter.</span></li>
 <li><strong>Partagez-la</strong><span>avec vos invités grâce à nos <a href="{{R}}message-liste-de-mariage/">textes tout prêts</a>.</span></li>
 </ol></div></section><div class="wave-bot"><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C 240 70 480 0 720 25 C 960 50 1200 10 1440 30 L1440 60 L0 60 Z"/></svg></div>
+<section class="wrap block">
+<h2>Derniers articles</h2>
+<div class="grid3">{''.join(gcard(x) for x in DERNIERS)}</div>
+</section>
 <section class="wrap block">
 <h2>Les guides des futurs mariés</h2>
 <div class="grid3">{''.join(gcard(x) for x in GUIDES[:6])}</div>
